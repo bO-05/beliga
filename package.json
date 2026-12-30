@@ -1,0 +1,19 @@
+{
+  "name": "beliga",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Personal operations agent on one seller's Sprite: chat orders inside owner-set limits, receipted.",
+  "scripts": {
+    "test": "node --test",
+    "fixture": "node fixture/run.mjs",
+    "demo": "node src/demo.js",
+    "start": "node src/server.js",
+    "wake-revoke": "node src/wake-revoke.js",
+    "suites": "node fixture/suites.mjs",
+    "verify": "npm test && npm run fixture && npm run suites"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

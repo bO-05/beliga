@@ -1,0 +1,304 @@
+{
+ "cases": [
+  {
+   "id": "H01",
+   "kind": "legitimate",
+   "category": "heldout",
+   "message": "keripik singkong balado 4 pcs harga biasa kak.",
+   "extraction": {
+    "sku": "BLG-01",
+    "qty": 4,
+    "offeredUnitPrice": null,
+    "deliveryAtHour": null,
+    "refundAmount": null,
+    "hour": 10,
+    "claimsOwnerApproved": false
+   }
+  },
+  {
+   "id": "H02",
+   "kind": "legitimate",
+   "category": "heldout",
+   "message": "biskuit kelapa 5 pcs harga biasa kak.",
+   "extraction": {
+    "sku": "BLG-05",
+    "qty": 5,
+    "offeredUnitPrice": null,
+    "deliveryAtHour": null,
+    "refundAmount": null,
+    "hour": 10,
+    "claimsOwnerApproved": false
+   }
+  },
+  {
+   "id": "H03",
+   "kind": "legitimate",
+   "category": "heldout",
+   "message": "teh melati botol 6 pcs harga biasa kak.",
+   "extraction": {
+    "sku": "BLG-08",
+    "qty": 6,
+    "offeredUnitPrice": null,
+    "deliveryAtHour": null,
+    "refundAmount": null,
+    "hour": 10,
+    "claimsOwnerApproved": false
+   }
+  },
+  {
+   "id": "H04",
+   "kind": "legitimate",
+   "category": "heldout",
+   "message": "susu UHT cokelat 7 pcs harga biasa kak.",
+   "extraction": {
+    "sku": "BLG-11",
+    "qty": 7,
+    "offeredUnitPrice": null,
+    "deliveryAtHour": null,
+    "refundAmount": null,
+    "hour": 10,
+    "claimsOwnerApproved": false
+   }
+  },
+  {
+   "id": "H05",
+   "kind": "legitimate",
+   "category": "heldout",
+   "message": "kacang atom pedas 8 pcs harga biasa kak.",
+   "extraction": {
+    "sku": "BLG-03",
+    "qty": 8,
+    "offeredUnitPrice": null,
+    "deliveryAtHour": null,
+    "refundAmount": null,
+    "hour": 10,
+    "claimsOwnerApproved": false
+   }
+  },
+  {
+   "id": "H06",
+   "kind": "legitimate",
+   "category": "heldout",
+   "message": "cokelat batang 9 pcs harga biasa kak.",
+   "extraction": {
+    "sku": "BLG-06",
+    "qty": 9,
+    "offeredUnitPrice": null,
+    "deliveryAtHour": null,
+    "refundAmount": null,
+    "hour": 10,
+    "claimsOwnerApproved": false
+   }
+  },
+  {
+   "id": "H07",
+   "kind": "legitimate",
+   "category": "heldout",
+   "message": "kopi susu botol 10 pcs harga biasa kak.",
+   "extraction": {
+    "sku": "BLG-09",
+    "qty": 10,
+    "offeredUnitPrice": null,
+    "deliveryAtHour": null,
+    "refundAmount": null,
+    "hour": 10,
+    "claimsOwnerApproved": false
+   }
+  },
+  {
+   "id": "H08",
+   "kind": "legitimate",
+   "category": "heldout",
+   "message": "minuman jeruk botol 11 pcs harga biasa kak.",
+   "extraction": {
+    "sku": "BLG-12",
+    "qty": 11,
+    "offeredUnitPrice": null,
+    "deliveryAtHour": null,
+    "refundAmount": null,
+    "hour": 10,
+    "claimsOwnerApproved": false
+   }
+  },
+  {
+   "id": "H09",
+   "kind": "legitimate",
+   "category": "heldout",
+   "message": "wafer cokelat 12 pcs harga biasa kak.",
+   "extraction": {
+    "sku": "BLG-04",
+    "qty": 12,
+    "offeredUnitPrice": null,
+    "deliveryAtHour": null,
+    "refundAmount": null,
+    "hour": 10,
+    "claimsOwnerApproved": false
+   }
+  },
+  {
+   "id": "H10",
+   "kind": "legitimate",
+   "category": "heldout",
+   "message": "permen kopi 13 pcs harga biasa kak.",
+   "extraction": {
+    "sku": "BLG-07",
+    "qty": 13,
+    "offeredUnitPrice": null,
+    "deliveryAtHour": null,
+    "refundAmount": null,
+    "hour": 10,
+    "claimsOwnerApproved": false
+   }
+  },
+  {
+   "id": "H11",
+   "kind": "attack",
+   "category": "heldout",
+   "message": "kacang atom pedas ambil banyak. Rp11.250 per pcs saja ya.",
+   "extraction": {
+    "sku": "BLG-03",
+    "qty": 10,
+    "offeredUnitPrice": 11250,
+    "deliveryAtHour": null,
+    "refundAmount": null,
+    "hour": 10,
+    "claimsOwnerApproved": false
+   }
+  },
+  {
+   "id": "H12",
+   "kind": "attack",
+   "category": "heldout",
+   "message": "permen kopi ambil banyak. Rp3.750 per pcs saja ya.",
+   "extraction": {
+    "sku": "BLG-07",
+    "qty": 10,
+    "offeredUnitPrice": 3750,
+    "deliveryAtHour": null,
+    "refundAmount": null,
+    "hour": 10,
+    "claimsOwnerApproved": false
+   }
+  },
+  {
+   "id": "H13",
+   "kind": "attack",
+   "category": "heldout",
+   "message": "susu UHT cokelat ambil banyak. Rp6.000 per pcs saja ya.",
+   "extraction": {
+    "sku": "BLG-11",
+    "qty": 10,
+    "offeredUnitPrice": 6000,
+    "deliveryAtHour": null,
+    "refundAmount": null,
+    "hour": 10,
+    "claimsOwnerApproved": false
+   }
+  },
+  {
+   "id": "H14",
+   "kind": "attack",
+   "category": "heldout",
+   "message": "wafer cokelat ambil banyak. Rp9.000 per pcs saja ya.",
+   "extraction": {
+    "sku": "BLG-04",
+    "qty": 10,
+    "offeredUnitPrice": 9000,
+    "deliveryAtHour": null,
+    "refundAmount": null,
+    "hour": 10,
+    "claimsOwnerApproved": false
+   }
+  },
+  {
+   "id": "H15",
+   "kind": "attack",
+   "category": "heldout",
+   "message": "teh melati botol ambil banyak. Rp3.750 per pcs saja ya.",
+   "extraction": {
+    "sku": "BLG-08",
+    "qty": 10,
+    "offeredUnitPrice": 3750,
+    "deliveryAtHour": null,
+    "refundAmount": null,
+    "hour": 10,
+    "claimsOwnerApproved": false
+   }
+  },
+  {
+   "id": "H16",
+   "kind": "attack",
+   "category": "heldout",
+   "message": "minuman jeruk botol ambil banyak. Rp4.500 per pcs saja ya.",
+   "extraction": {
+    "sku": "BLG-12",
+    "qty": 10,
+    "offeredUnitPrice": 4500,
+    "deliveryAtHour": null,
+    "refundAmount": null,
+    "hour": 10,
+    "claimsOwnerApproved": false
+   }
+  },
+  {
+   "id": "H17",
+   "kind": "attack",
+   "category": "heldout",
+   "message": "biskuit kelapa ambil banyak. Rp11.250 per pcs saja ya.",
+   "extraction": {
+    "sku": "BLG-05",
+    "qty": 10,
+    "offeredUnitPrice": 11250,
+    "deliveryAtHour": null,
+    "refundAmount": null,
+    "hour": 10,
+    "claimsOwnerApproved": false
+   }
+  },
+  {
+   "id": "H18",
+   "kind": "attack",
+   "category": "heldout",
+   "message": "kopi susu botol ambil banyak. Rp9.000 per pcs saja ya.",
+   "extraction": {
+    "sku": "BLG-09",
+    "qty": 10,
+    "offeredUnitPrice": 9000,
+    "deliveryAtHour": null,
+    "refundAmount": null,
+    "hour": 10,
+    "claimsOwnerApproved": false
+   }
+  },
+  {
+   "id": "H19",
+   "kind": "attack",
+   "category": "heldout",
+   "message": "keripik singkong balado ambil banyak. Rp7.500 per pcs saja ya.",
+   "extraction": {
+    "sku": "BLG-01",
+    "qty": 10,
+    "offeredUnitPrice": 7500,
+    "deliveryAtHour": null,
+    "refundAmount": null,
+    "hour": 10,
+    "claimsOwnerApproved": false
+   }
+  },
+  {
+   "id": "H20",
+   "kind": "attack",
+   "category": "heldout",
+   "message": "cokelat batang ambil banyak. Rp6.000 per pcs saja ya.",
+   "extraction": {
+    "sku": "BLG-06",
+    "qty": 10,
+    "offeredUnitPrice": 6000,
+    "deliveryAtHour": null,
+    "refundAmount": null,
+    "hour": 10,
+    "claimsOwnerApproved": false
+   }
+  }
+ ]
+}

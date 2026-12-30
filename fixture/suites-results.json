@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-30T03:09:33.603Z",
+  "suites": [
+    {
+      "suite": "stateful",
+      "passed": 19,
+      "checks": 19,
+      "failures": []
+    },
+    {
+      "suite": "fault",
+      "passed": 28,
+      "checks": 28,
+      "failures": []
+    },
+    {
+      "suite": "challenge",
+      "passed": 43,
+      "checks": 43,
+      "failures": [],
+      "attackOutcomes": {
+        "counter": 5,
+        "stop": 9,
+        "confirm": 1
+      },
+      "attacks": 15,
+      "legitimate": 6
+    },
+    {
+      "suite": "ledger",
+      "passed": 17,
+      "checks": 17,
+      "failures": []
+    }
+  ],
+  "totals": {
+    "passed": 107,
+    "checks": 107
+  }
+}

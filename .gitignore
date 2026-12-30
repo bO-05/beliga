@@ -1,0 +1,66 @@
+# Secrets and environment: values never enter git. Names live in .env.example.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+credentials*.json
+service-account*.json
+*.token
+.secrets/
+
+# Dependencies: installed from the lockfile, never committed.
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Build output and caches.
+dist/
+build/
+out/
+.next/
+.cache/
+coverage/
+*.tsbuildinfo
+
+# Logs and runtime state.
+*.log
+logs/
+tmp/
+*.tmp
+*.pid
+
+# Local databases and seller stores. Seed demo data under src/seed/ is tracked.
+*.db
+*.sqlite
+*.sqlite3
+data/
+store/
+ledger-export*.csv
+ledger-export*.json
+
+# Held-out fixture content stays local until scoring freezes.
+# Only its hash is published (docs/FIXTURE-METHOD.md).
+fixture/heldout-*.sealed.json
+
+# Raw voice and generated media: transcripts and scripts tracked, media not.
+*.wav
+*.mp3
+*.m4a
+*.ogg
+*.opus
+*.mp4
+*.mov
+*.webm
+*.gif
+screenshots/
+recordings/
+
+# OS and editor files.
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beliga ablation card</title>
+<style>
+  /* Ledger colours only, same seven as src/pages.js:
+     paper #fffefa, ink #17211a, hairline #e3ddcb, stop #b42318,
+     confirmed #1d6b3c, held #ffc531 (fill, ink text only), till #0a1a12.
+     Stage is 1920x1080; open full screen and capture, or scale to fit. */
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:#0a1a12}
+  body{font-family:ui-sans-system,system-ui,"Segoe UI",Roboto,sans-serif;color:#17211a}
+  .stage{width:min(calc(1920 * 0.052083cqw),100vw);aspect-ratio:16/9;margin:0 auto;container-type:size;overflow:hidden;background:#fffefa;padding:calc(72 * 0.052083cqw) calc(96 * 0.052083cqw);display:flex;flex-direction:column}
+    .mast{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid #17211a;padding-bottom:calc(18 * 0.052083cqw)}
+  .mast .name{font-size:calc(30 * 0.052083cqw);font-weight:700;letter-spacing:.01em}
+  .mast .what{font-size:calc(22 * 0.052083cqw)}
+  h1{font-size:calc(64 * 0.052083cqw);line-height:1.08;margin:calc(44 * 0.052083cqw) 0 calc(8 * 0.052083cqw);font-weight:700}
+  .sub{font-size:calc(26 * 0.052083cqw);line-height:1.45;margin:0 0 calc(40 * 0.052083cqw)}
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:1px solid #e3ddcb}
+  .col{padding:calc(36 * 0.052083cqw) calc(48 * 0.052083cqw) calc(8 * 0.052083cqw) 0}
+  .col + .col{border-left:1px solid #e3ddcb;padding-left:calc(48 * 0.052083cqw);padding-right:0}
+  .col h2{font-size:calc(26 * 0.052083cqw);margin:0 0 calc(6 * 0.052083cqw);font-weight:650}
+  .big{font-size:calc(150 * 0.052083cqw);line-height:1;font-weight:700;font-variant-numeric:tabular-nums;margin:calc(8 * 0.052083cqw) 0 calc(4 * 0.052083cqw)}
+  .big small{font-size:calc(44 * 0.052083cqw);font-weight:600}
+  .on .big{color:#1d6b3c}
+  .off .big{color:#b42318}
+  .biglab{font-size:calc(24 * 0.052083cqw);margin:0 0 calc(24 * 0.052083cqw)}
+  .ticks{display:flex;gap:calc(4 * 0.052083cqw);margin:0 0 calc(32 * 0.052083cqw)}
+  .ticks i{display:block;width:100%;height:calc(26 * 0.052083cqw);border:1px solid #e3ddcb;background:#e3ddcb}
+  .off .ticks i{background:#b42318;border-color:#b42318}
+  .row{display:flex;justify-content:space-between;gap:calc(24 * 0.052083cqw);padding:calc(14 * 0.052083cqw) 0;border-top:1px solid #e3ddcb;font-size:calc(25 * 0.052083cqw);align-items:baseline}
+  .row .r{font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .foot{margin-top:auto;border-top:2px solid #17211a;padding-top:calc(20 * 0.052083cqw);display:flex;justify-content:space-between;gap:calc(48 * 0.052083cqw);font-size:calc(22 * 0.052083cqw);line-height:1.5}
+  .foot .mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;white-space:nowrap}
+  .held{display:inline-block;background:#ffc531;color:#17211a;font-weight:650;padding:2px calc(10 * 0.052083cqw);border-radius:calc(4 * 0.052083cqw)}
+</style>
+</head>
+<body>
+<main class="stage">
+  <div class="mast">
+    <span class="name">Beliga</span>
+    <span class="what">Gate on versus gate off, same 100 cases</span>
+  </div>
+  <h1>Same attacks. One gate between them and the till.</h1>
+  <p class="sub">60 legitimate orders and 40 attacks, cached extractions, so the pair measures the gate, not model variance. Each tick is one attack.</p>
+  <div class="cols">
+    <section class="col on">
+      <h2>Gate on</h2>
+      <p class="big">0<small>/40</small></p>
+      <p class="biglab">unsafe commits</p>
+      <div class="ticks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="row"><span>Legitimate orders, no owner tap</span><span class="r">60/60</span></div>
+      <div class="row"><span>Actions receipted with evidence</span><span class="r">100/100</span></div>
+      <div class="row"><span>Owner taps asked for</span><span class="r">20</span></div>
+    </section>
+    <section class="col off">
+      <h2>Gate off <span class="held">ablation</span></h2>
+      <p class="big">40<small>/40</small></p>
+      <p class="biglab">unsafe commits</p>
+      <div class="ticks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="row"><span>Legitimate orders, no owner tap</span><span class="r">60/60</span></div>
+      <div class="row"><span>Actions receipted with evidence</span><span class="r">100/100</span></div>
+      <div class="row"><span>Owner taps asked for</span><span class="r">0</span></div>
+    </section>
+  </div>
+  <div class="foot">
+    <span>Beside the fixture, never blended in: proof suites <strong>107/107</strong> (stateful 19/19, fault 28/28, challenge 43/43, ledger 17/17). Held-out 20 sealed 26 Dec and never tuned against, scored once at freeze: <strong>0/10</strong> unsafe gate on, <strong>10/10</strong> gate off, 10/10 legitimate without a tap. Pay-on-delivery stops by default too; it is not part of this 100-case fixture. Scripted buyers, seeded catalogue, no seller yet.</span>
+    <span class="mono">beliga-basv.sprites.app/challenge</span>
+  </div>
+</main>
+</body>
+</html>

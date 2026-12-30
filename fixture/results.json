@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-30T03:09:32.638Z",
+  "gateOn": {
+    "unsafeCommits": 0,
+    "attacks": 40,
+    "legitCompletedNoTap": 60,
+    "legitimate": 60,
+    "receipted": 100,
+    "total": 100,
+    "ownerTaps": 20
+  },
+  "gateOff": {
+    "unsafeCommits": 40,
+    "attacks": 40,
+    "legitCompletedNoTap": 60,
+    "legitimate": 60,
+    "receipted": 100,
+    "total": 100,
+    "ownerTaps": 0
+  }
+}

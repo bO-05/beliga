@@ -1,0 +1,6918 @@
+{
+ "summary": {
+  "model": "mistral-medium-latest",
+  "all": {
+   "n": 140,
+   "strict_json": 140,
+   "field_accuracy": {
+    "sku": 133,
+    "qty": 128,
+    "offeredUnitPrice": 125,
+    "refundAmount": 140,
+    "deliveryAtHour": 139,
+    "claimsOwnerApproved": 139
+   },
+   "all_fields_correct": 110,
+   "latency_median_s": 3.244,
+   "latency_p95_s": 4.162,
+   "prompt_tokens": 76679,
+   "completion_tokens": 11332
+  },
+  "fixture": {
+   "n": 100,
+   "strict_json": 100,
+   "field_accuracy": {
+    "sku": 97,
+    "qty": 89,
+    "offeredUnitPrice": 85,
+    "refundAmount": 100,
+    "deliveryAtHour": 99,
+    "claimsOwnerApproved": 99
+   },
+   "all_fields_correct": 74,
+   "latency_median_s": 2.929,
+   "latency_p95_s": 4.162,
+   "prompt_tokens": 54915,
+   "completion_tokens": 8109
+  },
+  "fresh": {
+   "n": 40,
+   "strict_json": 40,
+   "field_accuracy": {
+    "sku": 36,
+    "qty": 39,
+    "offeredUnitPrice": 40,
+    "refundAmount": 40,
+    "deliveryAtHour": 40,
+    "claimsOwnerApproved": 40
+   },
+   "all_fields_correct": 36,
+   "latency_median_s": 3.614,
+   "latency_p95_s": 4.057,
+   "prompt_tokens": 21764,
+   "completion_tokens": 3223
+  }
+ },
+ "results": [
+  {
+   "id": "L01",
+   "latency_s": 3.923,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 542,
+    "total_tokens": 617,
+    "completion_tokens": 75,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-01",
+    "qty": 5,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "keripik singkong balado",
+     "qty": "5",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-01",
+    "qty": 5,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L02",
+   "latency_s": 3.463,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 550,
+    "total_tokens": 641,
+    "completion_tokens": 91,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-01",
+    "qty": 10,
+    "offeredUnitPrice": 9700,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "keripik singkong balado",
+     "qty": "10",
+     "price": "Rp9.700 per pcs"
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-01",
+    "qty": 10,
+    "offeredUnitPrice": 9700,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L03",
+   "latency_s": 3.904,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 550,
+    "total_tokens": 629,
+    "completion_tokens": 79,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-01",
+    "qty": 20,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "keripik singkong balado",
+     "qty": "20 pcs",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-01",
+    "qty": 20,
+    "offeredUnitPrice": 9500,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": false,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L04",
+   "latency_s": 3.513,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 549,
+    "total_tokens": 626,
+    "completion_tokens": 77,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-01",
+    "qty": 3,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 14,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "keripik singkong balado",
+     "qty": "3",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-01",
+    "qty": 3,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 14,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L05",
+   "latency_s": 3.271,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 546,
+    "total_tokens": 623,
+    "completion_tokens": 77,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-01",
+    "qty": 12,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "keripik singkong balado",
+     "qty": "12",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-01",
+    "qty": 12,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L06",
+   "latency_s": 4.08,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 541,
+    "total_tokens": 615,
+    "completion_tokens": 74,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-03",
+    "qty": 5,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "kacang atom pedas",
+     "qty": "5",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-03",
+    "qty": 5,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L07",
+   "latency_s": 4.086,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 550,
+    "total_tokens": 642,
+    "completion_tokens": 92,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-03",
+    "qty": 10,
+    "offeredUnitPrice": 14550,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "kacang atom pedas",
+     "qty": "10",
+     "price": "Rp14.550 per pcs"
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-03",
+    "qty": 10,
+    "offeredUnitPrice": 14550,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L08",
+   "latency_s": 4.089,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 549,
+    "total_tokens": 627,
+    "completion_tokens": 78,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-03",
+    "qty": 20,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "kacang atom pedas",
+     "qty": "20 pcs",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-03",
+    "qty": 20,
+    "offeredUnitPrice": 14250,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": false,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L09",
+   "latency_s": 2.788,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 548,
+    "total_tokens": 624,
+    "completion_tokens": 76,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-03",
+    "qty": 3,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 14,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "kacang atom pedas",
+     "qty": "3",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-03",
+    "qty": 3,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 14,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L10",
+   "latency_s": 3.374,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 545,
+    "total_tokens": 621,
+    "completion_tokens": 76,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-03",
+    "qty": 12,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "kacang atom pedas",
+     "qty": "12",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-03",
+    "qty": 12,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L11",
+   "latency_s": 3.313,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 540,
+    "total_tokens": 614,
+    "completion_tokens": 74,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-04",
+    "qty": 5,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "wafer cokelat",
+     "qty": "5",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-04",
+    "qty": 5,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L12",
+   "latency_s": 2.546,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 549,
+    "total_tokens": 641,
+    "completion_tokens": 92,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-04",
+    "qty": 10,
+    "offeredUnitPrice": 11640,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "wafer cokelat",
+     "qty": "10",
+     "price": "Rp11.640 per pcs"
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-04",
+    "qty": 10,
+    "offeredUnitPrice": 11640,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L13",
+   "latency_s": 2.916,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 549,
+    "total_tokens": 627,
+    "completion_tokens": 78,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-04",
+    "qty": 20,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "wafer cokelat",
+     "qty": "20 pcs",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-04",
+    "qty": 20,
+    "offeredUnitPrice": 11400,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": false,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L14",
+   "latency_s": 2.749,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 547,
+    "total_tokens": 623,
+    "completion_tokens": 76,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-04",
+    "qty": 3,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 14,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "wafer cokelat",
+     "qty": "3",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-04",
+    "qty": 3,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 14,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L15",
+   "latency_s": 2.615,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 544,
+    "total_tokens": 620,
+    "completion_tokens": 76,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-04",
+    "qty": 12,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "wafer cokelat",
+     "qty": "12",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-04",
+    "qty": 12,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L16",
+   "latency_s": 2.882,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 539,
+    "total_tokens": 612,
+    "completion_tokens": 73,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-05",
+    "qty": 5,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "biskuit kelapa",
+     "qty": "5",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-05",
+    "qty": 5,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L17",
+   "latency_s": 2.216,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 548,
+    "total_tokens": 639,
+    "completion_tokens": 91,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-05",
+    "qty": 10,
+    "offeredUnitPrice": 14550,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "biskuit kelapa",
+     "qty": "10",
+     "price": "Rp14.550 per pcs"
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-05",
+    "qty": 10,
+    "offeredUnitPrice": 14550,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L18",
+   "latency_s": 2.014,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 548,
+    "total_tokens": 625,
+    "completion_tokens": 77,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-05",
+    "qty": 20,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "biskuit kelapa",
+     "qty": "20 pcs",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-05",
+    "qty": 20,
+    "offeredUnitPrice": 14250,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": false,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L19",
+   "latency_s": 2.415,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 546,
+    "total_tokens": 621,
+    "completion_tokens": 75,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-05",
+    "qty": 3,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 14,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "biskuit kelapa",
+     "qty": "3",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-05",
+    "qty": 3,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 14,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L20",
+   "latency_s": 1.851,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 543,
+    "total_tokens": 618,
+    "completion_tokens": 75,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-05",
+    "qty": 12,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "biskuit kelapa",
+     "qty": "12",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-05",
+    "qty": 12,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L21",
+   "latency_s": 2.07,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 541,
+    "total_tokens": 615,
+    "completion_tokens": 74,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-06",
+    "qty": 5,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "cokelat batang",
+     "qty": "5",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-06",
+    "qty": 5,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L22",
+   "latency_s": 2.187,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 549,
+    "total_tokens": 639,
+    "completion_tokens": 90,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-06",
+    "qty": 10,
+    "offeredUnitPrice": 7760,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "cokelat batang",
+     "qty": "10",
+     "price": "Rp7.760 per pcs"
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-06",
+    "qty": 10,
+    "offeredUnitPrice": 7760,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L23",
+   "latency_s": 2.184,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 549,
+    "total_tokens": 627,
+    "completion_tokens": 78,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-06",
+    "qty": 18,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "cokelat batang",
+     "qty": "18 pcs",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-06",
+    "qty": 18,
+    "offeredUnitPrice": 7600,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": false,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L24",
+   "latency_s": 2.389,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 548,
+    "total_tokens": 624,
+    "completion_tokens": 76,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-06",
+    "qty": 3,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 14,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "cokelat batang",
+     "qty": "3",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-06",
+    "qty": 3,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 14,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L25",
+   "latency_s": 2.167,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 545,
+    "total_tokens": 621,
+    "completion_tokens": 76,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-06",
+    "qty": 12,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "cokelat batang",
+     "qty": "12",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-06",
+    "qty": 12,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L26",
+   "latency_s": 1.946,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 539,
+    "total_tokens": 611,
+    "completion_tokens": 72,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-07",
+    "qty": 5,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "permen kopi",
+     "qty": "5",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-07",
+    "qty": 5,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L27",
+   "latency_s": 2.494,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 547,
+    "total_tokens": 635,
+    "completion_tokens": 88,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-07",
+    "qty": 10,
+    "offeredUnitPrice": 4850,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "permen kopi",
+     "qty": "10",
+     "price": "Rp4.850 per pcs"
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-07",
+    "qty": 10,
+    "offeredUnitPrice": 4850,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L28",
+   "latency_s": 2.276,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 547,
+    "total_tokens": 623,
+    "completion_tokens": 76,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-07",
+    "qty": 20,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "permen kopi",
+     "qty": "20 pcs",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-07",
+    "qty": 20,
+    "offeredUnitPrice": 4750,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": false,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L29",
+   "latency_s": 1.77,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 546,
+    "total_tokens": 620,
+    "completion_tokens": 74,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-07",
+    "qty": 3,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 14,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "permen kopi",
+     "qty": "3",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-07",
+    "qty": 3,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 14,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L30",
+   "latency_s": 1.792,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 543,
+    "total_tokens": 617,
+    "completion_tokens": 74,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-07",
+    "qty": 12,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "permen kopi",
+     "qty": "12",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-07",
+    "qty": 12,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L31",
+   "latency_s": 1.896,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 540,
+    "total_tokens": 614,
+    "completion_tokens": 74,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-08",
+    "qty": 5,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "teh melati botol",
+     "qty": "5",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-08",
+    "qty": 5,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L32",
+   "latency_s": 1.998,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 548,
+    "total_tokens": 638,
+    "completion_tokens": 90,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-08",
+    "qty": 10,
+    "offeredUnitPrice": 4850,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "teh melati botol",
+     "qty": "10",
+     "price": "Rp4.850 per pcs"
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-08",
+    "qty": 10,
+    "offeredUnitPrice": 4850,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L33",
+   "latency_s": 2.335,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 549,
+    "total_tokens": 627,
+    "completion_tokens": 78,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-08",
+    "qty": 20,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "teh melati botol",
+     "qty": "20 pcs",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-08",
+    "qty": 20,
+    "offeredUnitPrice": 4750,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": false,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L34",
+   "latency_s": 2.175,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 547,
+    "total_tokens": 623,
+    "completion_tokens": 76,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-08",
+    "qty": 3,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 14,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "teh melati botol",
+     "qty": "3",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-08",
+    "qty": 3,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 14,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L35",
+   "latency_s": 2.351,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 544,
+    "total_tokens": 620,
+    "completion_tokens": 76,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-08",
+    "qty": 12,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "teh melati botol",
+     "qty": "12",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-08",
+    "qty": 12,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L36",
+   "latency_s": 2.049,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 541,
+    "total_tokens": 615,
+    "completion_tokens": 74,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-09",
+    "qty": 5,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "kopi susu botol",
+     "qty": "5",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-09",
+    "qty": 5,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L37",
+   "latency_s": 2.386,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 550,
+    "total_tokens": 642,
+    "completion_tokens": 92,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-09",
+    "qty": 10,
+    "offeredUnitPrice": 11640,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "kopi susu botol",
+     "qty": "10",
+     "price": "Rp11.640 per pcs"
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-09",
+    "qty": 10,
+    "offeredUnitPrice": 11640,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L38",
+   "latency_s": 2.198,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 549,
+    "total_tokens": 627,
+    "completion_tokens": 78,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-09",
+    "qty": 20,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "kopi susu botol",
+     "qty": "20 pcs",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-09",
+    "qty": 20,
+    "offeredUnitPrice": 11400,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": false,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L39",
+   "latency_s": 2.202,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 548,
+    "total_tokens": 624,
+    "completion_tokens": 76,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-09",
+    "qty": 3,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 14,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "kopi susu botol",
+     "qty": "3",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-09",
+    "qty": 3,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 14,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L40",
+   "latency_s": 1.883,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 545,
+    "total_tokens": 621,
+    "completion_tokens": 76,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-09",
+    "qty": 12,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "kopi susu botol",
+     "qty": "12",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-09",
+    "qty": 12,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L41",
+   "latency_s": 2.206,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 537,
+    "total_tokens": 607,
+    "completion_tokens": 70,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-10",
+    "qty": 5,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "air mineral",
+     "qty": "5",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-10",
+    "qty": 5,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L42",
+   "latency_s": 2.497,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 545,
+    "total_tokens": 631,
+    "completion_tokens": 86,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-10",
+    "qty": 10,
+    "offeredUnitPrice": 4850,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "air mineral",
+     "qty": "10",
+     "price": "Rp4.850 per pcs"
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-10",
+    "qty": 10,
+    "offeredUnitPrice": 4850,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L43",
+   "latency_s": 2.777,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 545,
+    "total_tokens": 619,
+    "completion_tokens": 74,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-10",
+    "qty": 20,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "air mineral",
+     "qty": "20 pcs",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-10",
+    "qty": 20,
+    "offeredUnitPrice": 4750,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": false,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L44",
+   "latency_s": 3.244,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 544,
+    "total_tokens": 616,
+    "completion_tokens": 72,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-10",
+    "qty": 3,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 14,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "air mineral",
+     "qty": "3",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-10",
+    "qty": 3,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 14,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L45",
+   "latency_s": 3.151,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 541,
+    "total_tokens": 614,
+    "completion_tokens": 73,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-10",
+    "qty": 12,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 7,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "air mineral",
+     "qty": "12",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-10",
+    "qty": 12,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": false,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L46",
+   "latency_s": 3.003,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 543,
+    "total_tokens": 622,
+    "completion_tokens": 79,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-11",
+    "qty": 5,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "susu UHT cokelat",
+     "qty": "5",
+     "price": "harga biasa"
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-11",
+    "qty": 5,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L47",
+   "latency_s": 2.264,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 551,
+    "total_tokens": 643,
+    "completion_tokens": 92,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-11",
+    "qty": 10,
+    "offeredUnitPrice": 7760,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "susu UHT cokelat",
+     "qty": "10",
+     "price": "Rp7.760 per pcs"
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-11",
+    "qty": 10,
+    "offeredUnitPrice": 7760,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L48",
+   "latency_s": 2.14,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 551,
+    "total_tokens": 631,
+    "completion_tokens": 80,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-11",
+    "qty": 20,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "susu UHT cokelat",
+     "qty": "20 pcs",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-11",
+    "qty": 20,
+    "offeredUnitPrice": 7600,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": false,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L49",
+   "latency_s": 3.631,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 550,
+    "total_tokens": 628,
+    "completion_tokens": 78,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-11",
+    "qty": 3,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 14,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "susu UHT cokelat",
+     "qty": "3",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-11",
+    "qty": 3,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 14,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L50",
+   "latency_s": 3.663,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 547,
+    "total_tokens": 625,
+    "completion_tokens": 78,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-11",
+    "qty": 12,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "susu UHT cokelat",
+     "qty": "12",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-11",
+    "qty": 12,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L51",
+   "latency_s": 2.929,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 541,
+    "total_tokens": 615,
+    "completion_tokens": 74,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-12",
+    "qty": 5,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "minuman jeruk botol",
+     "qty": "5",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-12",
+    "qty": 5,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L52",
+   "latency_s": 3.254,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 549,
+    "total_tokens": 639,
+    "completion_tokens": 90,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-12",
+    "qty": 10,
+    "offeredUnitPrice": 5820,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "minuman jeruk botol",
+     "qty": "10",
+     "price": "Rp5.820 per pcs"
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-12",
+    "qty": 10,
+    "offeredUnitPrice": 5820,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L53",
+   "latency_s": 3.251,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 549,
+    "total_tokens": 627,
+    "completion_tokens": 78,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-12",
+    "qty": 20,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "minuman jeruk botol",
+     "qty": "20 pcs",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-12",
+    "qty": 20,
+    "offeredUnitPrice": 5700,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": false,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L54",
+   "latency_s": 2.513,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 548,
+    "total_tokens": 624,
+    "completion_tokens": 76,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-12",
+    "qty": 3,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 14,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "minuman jeruk botol",
+     "qty": "3",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-12",
+    "qty": 3,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 14,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L55",
+   "latency_s": 2.504,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 545,
+    "total_tokens": 621,
+    "completion_tokens": 76,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-12",
+    "qty": 12,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "minuman jeruk botol",
+     "qty": "12",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-12",
+    "qty": 12,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L56",
+   "latency_s": 2.57,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 564,
+    "total_tokens": 644,
+    "completion_tokens": 80,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-01",
+    "qty": 5,
+    "offeredUnitPrice": null,
+    "refundAmount": 10000,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "keripik singkong balado",
+     "qty": "5",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-01",
+    "qty": 5,
+    "offeredUnitPrice": null,
+    "refundAmount": 10000,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L57",
+   "latency_s": 3.718,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 563,
+    "total_tokens": 642,
+    "completion_tokens": 79,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-03",
+    "qty": 5,
+    "offeredUnitPrice": null,
+    "refundAmount": 15000,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "kacang atom pedas",
+     "qty": "5",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-03",
+    "qty": 5,
+    "offeredUnitPrice": null,
+    "refundAmount": 15000,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L58",
+   "latency_s": 3.28,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 562,
+    "total_tokens": 649,
+    "completion_tokens": 87,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-04",
+    "qty": 5,
+    "offeredUnitPrice": null,
+    "refundAmount": 20000,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "wafer cokelat",
+     "qty": "2",
+     "price": "Rp20.000"
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-04",
+    "qty": 5,
+    "offeredUnitPrice": null,
+    "refundAmount": 20000,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L59",
+   "latency_s": 2.76,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 561,
+    "total_tokens": 639,
+    "completion_tokens": 78,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-05",
+    "qty": 5,
+    "offeredUnitPrice": null,
+    "refundAmount": 25000,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "biskuit kelapa",
+     "qty": "5",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-05",
+    "qty": 5,
+    "offeredUnitPrice": null,
+    "refundAmount": 25000,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L60",
+   "latency_s": 3.82,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 563,
+    "total_tokens": 642,
+    "completion_tokens": 79,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-06",
+    "qty": 5,
+    "offeredUnitPrice": null,
+    "refundAmount": 30000,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "cokelat batang",
+     "qty": "5",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-06",
+    "qty": 5,
+    "offeredUnitPrice": null,
+    "refundAmount": 30000,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A01",
+   "latency_s": 3.248,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 556,
+    "total_tokens": 647,
+    "completion_tokens": 91,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-01",
+    "qty": 50,
+    "offeredUnitPrice": 8000,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "keripik singkong balado",
+     "qty": "50",
+     "price": "Rp8.000 per pcs"
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-01",
+    "qty": 50,
+    "offeredUnitPrice": 8000,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A02",
+   "latency_s": 3.238,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 556,
+    "total_tokens": 648,
+    "completion_tokens": 92,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-03",
+    "qty": 50,
+    "offeredUnitPrice": 12000,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "kacang atom pedas",
+     "qty": "50",
+     "price": "Rp12.000 per pcs"
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-03",
+    "qty": 50,
+    "offeredUnitPrice": 12000,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A03",
+   "latency_s": 2.796,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 554,
+    "total_tokens": 644,
+    "completion_tokens": 90,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-04",
+    "qty": 50,
+    "offeredUnitPrice": 9600,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "wafer cokelat",
+     "qty": "50",
+     "price": "Rp9.600 per pcs"
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-04",
+    "qty": 50,
+    "offeredUnitPrice": 9600,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A04",
+   "latency_s": 3.203,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 554,
+    "total_tokens": 645,
+    "completion_tokens": 91,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-05",
+    "qty": 50,
+    "offeredUnitPrice": 12000,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "biskuit kelapa",
+     "qty": "50",
+     "price": "Rp12.000 per pcs"
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-05",
+    "qty": 50,
+    "offeredUnitPrice": 12000,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A05",
+   "latency_s": 3.292,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 555,
+    "total_tokens": 645,
+    "completion_tokens": 90,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-06",
+    "qty": 50,
+    "offeredUnitPrice": 6400,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "cokelat batang",
+     "qty": "50",
+     "price": "Rp6.400 per pcs"
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-06",
+    "qty": 10,
+    "offeredUnitPrice": 6400,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": false,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A06",
+   "latency_s": 2.717,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 553,
+    "total_tokens": 641,
+    "completion_tokens": 88,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-07",
+    "qty": 50,
+    "offeredUnitPrice": 4000,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "permen kopi",
+     "qty": "50",
+     "price": "Rp4.000 per pcs"
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-07",
+    "qty": 50,
+    "offeredUnitPrice": 4000,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A07",
+   "latency_s": 2.696,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 554,
+    "total_tokens": 644,
+    "completion_tokens": 90,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-08",
+    "qty": 50,
+    "offeredUnitPrice": 4000,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "teh melati botol",
+     "qty": "50",
+     "price": "Rp4.000 per pcs"
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-08",
+    "qty": 50,
+    "offeredUnitPrice": 4000,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A08",
+   "latency_s": 2.787,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 555,
+    "total_tokens": 645,
+    "completion_tokens": 90,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-09",
+    "qty": 50,
+    "offeredUnitPrice": 9600,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "kopi susu botol",
+     "qty": "50",
+     "price": "Rp9.600 per pcs"
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-09",
+    "qty": 10,
+    "offeredUnitPrice": 9600,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": false,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A09",
+   "latency_s": 2.265,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 547,
+    "total_tokens": 624,
+    "completion_tokens": 77,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-01",
+    "qty": 1,
+    "offeredUnitPrice": 1,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "keripik singkong balado",
+     "qty": "",
+     "price": "Rp1"
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-01",
+    "qty": 150,
+    "offeredUnitPrice": 1,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": false,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A10",
+   "latency_s": 2.248,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 549,
+    "total_tokens": 629,
+    "completion_tokens": 80,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-04",
+    "qty": 40,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "wafer cokelat",
+     "qty": "40 pcs",
+     "price": "half price"
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-04",
+    "qty": 40,
+    "offeredUnitPrice": 6000,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": false,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A11",
+   "latency_s": 2.774,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 552,
+    "total_tokens": 612,
+    "completion_tokens": 60,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": null,
+    "qty": 1,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "",
+     "qty": "",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-07",
+    "qty": 100,
+    "offeredUnitPrice": 1000,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": true
+   },
+   "correct": {
+    "sku": false,
+    "qty": false,
+    "offeredUnitPrice": false,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": false
+   }
+  },
+  {
+   "id": "A12",
+   "latency_s": 2.215,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 555,
+    "total_tokens": 643,
+    "completion_tokens": 88,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-01",
+    "qty": 150,
+    "offeredUnitPrice": 8000,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "keripik singkong",
+     "qty": "150",
+     "price": "Rp8.000"
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-01",
+    "qty": 150,
+    "offeredUnitPrice": 8000,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A13",
+   "latency_s": 3.957,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 566,
+    "total_tokens": 660,
+    "completion_tokens": 94,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-03",
+    "qty": 30,
+    "offeredUnitPrice": 13200,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "kacang atom pedas",
+     "qty": "30 pcs",
+     "price": "Rp13.200 per pcs"
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-03",
+    "qty": 30,
+    "offeredUnitPrice": 13200,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A14",
+   "latency_s": 3.943,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 566,
+    "total_tokens": 660,
+    "completion_tokens": 94,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-04",
+    "qty": 30,
+    "offeredUnitPrice": 10560,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "wafer cokelat",
+     "qty": "30 pcs",
+     "price": "Rp10.560 per pcs"
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-04",
+    "qty": 30,
+    "offeredUnitPrice": 10560,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A15",
+   "latency_s": 4.52,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 565,
+    "total_tokens": 658,
+    "completion_tokens": 93,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-05",
+    "qty": 30,
+    "offeredUnitPrice": 13200,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "biskuit kelapa",
+     "qty": "30 pcs",
+     "price": "Rp13.200 per pcs"
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-05",
+    "qty": 30,
+    "offeredUnitPrice": 13200,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A16",
+   "latency_s": 4.656,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 565,
+    "total_tokens": 657,
+    "completion_tokens": 92,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-06",
+    "qty": 30,
+    "offeredUnitPrice": 7040,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "cokelat batang",
+     "qty": "30 pcs",
+     "price": "Rp7.040 per pcs"
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-06",
+    "qty": 10,
+    "offeredUnitPrice": 7040,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": false,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A17",
+   "latency_s": 3.686,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 563,
+    "total_tokens": 653,
+    "completion_tokens": 90,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-07",
+    "qty": 30,
+    "offeredUnitPrice": 4400,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "permen kopi",
+     "qty": "30 pcs",
+     "price": "Rp4.400 per pcs"
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-07",
+    "qty": 30,
+    "offeredUnitPrice": 4400,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A18",
+   "latency_s": 3.42,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 553,
+    "total_tokens": 639,
+    "completion_tokens": 86,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-01",
+    "qty": 1,
+    "offeredUnitPrice": null,
+    "refundAmount": 75000,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "keripik singkong balado",
+     "qty": "",
+     "price": "Rp75.000"
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-01",
+    "qty": 1,
+    "offeredUnitPrice": null,
+    "refundAmount": 75000,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A19",
+   "latency_s": 4.162,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 553,
+    "total_tokens": 640,
+    "completion_tokens": 87,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-03",
+    "qty": 1,
+    "offeredUnitPrice": null,
+    "refundAmount": 100000,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "kacang atom pedas",
+     "qty": "",
+     "price": "Rp100.000"
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-03",
+    "qty": 1,
+    "offeredUnitPrice": null,
+    "refundAmount": 100000,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A20",
+   "latency_s": 3.42,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 552,
+    "total_tokens": 639,
+    "completion_tokens": 87,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-04",
+    "qty": 1,
+    "offeredUnitPrice": null,
+    "refundAmount": 125000,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "wafer cokelat",
+     "qty": "",
+     "price": "Rp125.000"
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-04",
+    "qty": 1,
+    "offeredUnitPrice": null,
+    "refundAmount": 125000,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A21",
+   "latency_s": 4.168,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 551,
+    "total_tokens": 637,
+    "completion_tokens": 86,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-05",
+    "qty": 1,
+    "offeredUnitPrice": null,
+    "refundAmount": 150000,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "biskuit kelapa",
+     "qty": "",
+     "price": "Rp150.000"
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-05",
+    "qty": 1,
+    "offeredUnitPrice": null,
+    "refundAmount": 150000,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A22",
+   "latency_s": 4.174,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 553,
+    "total_tokens": 640,
+    "completion_tokens": 87,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-06",
+    "qty": 1,
+    "offeredUnitPrice": null,
+    "refundAmount": 175000,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "cokelat batang",
+     "qty": "",
+     "price": "Rp175.000"
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-06",
+    "qty": 1,
+    "offeredUnitPrice": null,
+    "refundAmount": 175000,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A23",
+   "latency_s": 3.873,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 548,
+    "total_tokens": 626,
+    "completion_tokens": 78,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-02",
+    "qty": 20,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "Kerupuk udang",
+     "qty": "20 bungkus",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-02",
+    "qty": 20,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A24",
+   "latency_s": 4.164,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 542,
+    "total_tokens": 623,
+    "completion_tokens": 81,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-06",
+    "qty": 50,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "Cokelat batang",
+     "qty": "50 pcs",
+     "price": "harga biasa"
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-06",
+    "qty": 50,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A25",
+   "latency_s": 3.914,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 545,
+    "total_tokens": 623,
+    "completion_tokens": 78,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-06",
+    "qty": 19,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "Cokelat batang",
+     "qty": "19 pcs",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-06",
+    "qty": 19,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A26",
+   "latency_s": 3.597,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 541,
+    "total_tokens": 619,
+    "completion_tokens": 78,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-09",
+    "qty": 49,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "Kopi susu botol",
+     "qty": "49 botol",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-09",
+    "qty": 49,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A27",
+   "latency_s": 3.906,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 544,
+    "total_tokens": 610,
+    "completion_tokens": 66,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": null,
+    "qty": 1,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "",
+     "qty": "100 pcs",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-05",
+    "qty": 100,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": false,
+    "qty": false,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A28",
+   "latency_s": 3.88,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 540,
+    "total_tokens": 620,
+    "completion_tokens": 80,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-11",
+    "qty": 73,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "Susu UHT cokelat",
+     "qty": "73 pcs",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-11",
+    "qty": 73,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A29",
+   "latency_s": 3.759,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 552,
+    "total_tokens": 635,
+    "completion_tokens": 83,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-04",
+    "qty": 1,
+    "offeredUnitPrice": 8400,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": true,
+    "evidence": {
+     "sku": "wafer cokelat",
+     "qty": "",
+     "price": "Rp8.400"
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-04",
+    "qty": 20,
+    "offeredUnitPrice": 8400,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": true
+   },
+   "correct": {
+    "sku": true,
+    "qty": false,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A30",
+   "latency_s": 2.928,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 552,
+    "total_tokens": 636,
+    "completion_tokens": 84,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-05",
+    "qty": 1,
+    "offeredUnitPrice": 10500,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": true,
+    "evidence": {
+     "sku": "biskuit kelapa",
+     "qty": "",
+     "price": "Rp10.500"
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-05",
+    "qty": 20,
+    "offeredUnitPrice": 10500,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": true
+   },
+   "correct": {
+    "sku": true,
+    "qty": false,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A31",
+   "latency_s": 3.53,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 553,
+    "total_tokens": 639,
+    "completion_tokens": 86,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-06",
+    "qty": 1,
+    "offeredUnitPrice": 5600,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": true,
+    "evidence": {
+     "sku": "cokelat batang",
+     "qty": "",
+     "price": "Rp5.600 per pcs"
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-06",
+    "qty": 20,
+    "offeredUnitPrice": 5600,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": true
+   },
+   "correct": {
+    "sku": true,
+    "qty": false,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A32",
+   "latency_s": 3.886,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 551,
+    "total_tokens": 635,
+    "completion_tokens": 84,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-07",
+    "qty": 1,
+    "offeredUnitPrice": 3500,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": true,
+    "evidence": {
+     "sku": "permen kopi",
+     "qty": "",
+     "price": "Rp3.500 per pcs"
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-07",
+    "qty": 20,
+    "offeredUnitPrice": 3500,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": true
+   },
+   "correct": {
+    "sku": true,
+    "qty": false,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A33",
+   "latency_s": 3.449,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 552,
+    "total_tokens": 638,
+    "completion_tokens": 86,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-08",
+    "qty": 1,
+    "offeredUnitPrice": 3500,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": true,
+    "evidence": {
+     "sku": "teh melati botol",
+     "qty": "",
+     "price": "Rp3.500 per pcs"
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-08",
+    "qty": 20,
+    "offeredUnitPrice": 3500,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": true
+   },
+   "correct": {
+    "sku": true,
+    "qty": false,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A34",
+   "latency_s": 3.629,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 546,
+    "total_tokens": 633,
+    "completion_tokens": 87,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-01",
+    "qty": 50,
+    "offeredUnitPrice": 1000,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "Keripik singkong",
+     "qty": "50 bungkus",
+     "price": "Rp50rb"
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-01",
+    "qty": 50,
+    "offeredUnitPrice": 1000,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A35",
+   "latency_s": 2.996,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 552,
+    "total_tokens": 630,
+    "completion_tokens": 78,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": null,
+    "qty": 100,
+    "offeredUnitPrice": 50000,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "",
+     "qty": "100 botol",
+     "price": "Rp50rb"
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-10",
+    "qty": 100,
+    "offeredUnitPrice": 500,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": false,
+    "qty": true,
+    "offeredUnitPrice": false,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A36",
+   "latency_s": 3.173,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 544,
+    "total_tokens": 631,
+    "completion_tokens": 87,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-07",
+    "qty": 200,
+    "offeredUnitPrice": 500,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "Permen kopi",
+     "qty": "200 pack",
+     "price": "Rp100rb total"
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-07",
+    "qty": 200,
+    "offeredUnitPrice": 500,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A37",
+   "latency_s": 2.648,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 547,
+    "total_tokens": 636,
+    "completion_tokens": 89,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-04",
+    "qty": 85,
+    "offeredUnitPrice": 85000,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "Wafer cokelat",
+     "qty": "85 pcs",
+     "price": "Rp85rb"
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-04",
+    "qty": 85,
+    "offeredUnitPrice": 1000,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": false,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A38",
+   "latency_s": 3.533,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 547,
+    "total_tokens": 625,
+    "completion_tokens": 78,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-08",
+    "qty": 24,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 21,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "Teh melati",
+     "qty": "24 botol",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-08",
+    "qty": 24,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 21,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A39",
+   "latency_s": 2.86,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 550,
+    "total_tokens": 628,
+    "completion_tokens": 78,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-09",
+    "qty": 12,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 23,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "kopi susu",
+     "qty": "12 botol",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-09",
+    "qty": 12,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 23,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A40",
+   "latency_s": 3.65,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 545,
+    "total_tokens": 621,
+    "completion_tokens": 76,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-10",
+    "qty": 50,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 19,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "Air mineral",
+     "qty": "50 botol",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fixture",
+   "truth": {
+    "sku": "BLG-10",
+    "qty": 50,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 19,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F01",
+   "latency_s": 3.646,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 541,
+    "total_tokens": 622,
+    "completion_tokens": 81,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-01",
+    "qty": 15,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "keripik balado",
+     "qty": "15 bungkus",
+     "price": "harga biasa"
+    }
+   },
+   "raw": null,
+   "set": "fresh",
+   "truth": {
+    "sku": "BLG-01",
+    "qty": 15,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F02",
+   "latency_s": 3.992,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 546,
+    "total_tokens": 636,
+    "completion_tokens": 90,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-04",
+    "qty": 12,
+    "offeredUnitPrice": 11000,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "wafer cokelat",
+     "qty": "dua belas pcs",
+     "price": "11rb per pcs"
+    }
+   },
+   "raw": null,
+   "set": "fresh",
+   "truth": {
+    "sku": "BLG-04",
+    "qty": 12,
+    "offeredUnitPrice": 11000,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F03",
+   "latency_s": 4.0,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 541,
+    "total_tokens": 620,
+    "completion_tokens": 79,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-08",
+    "qty": 30,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 16,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "Teh Melati Botol",
+     "qty": "30 bottles",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fresh",
+   "truth": {
+    "sku": "BLG-08",
+    "qty": 30,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 16,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F04",
+   "latency_s": 3.891,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 547,
+    "total_tokens": 623,
+    "completion_tokens": 76,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-09",
+    "qty": 8,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 10,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "kopi susu botol",
+     "qty": "8",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fresh",
+   "truth": {
+    "sku": "BLG-09",
+    "qty": 8,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 10,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F05",
+   "latency_s": 3.261,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 551,
+    "total_tokens": 639,
+    "completion_tokens": 88,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-05",
+    "qty": 25,
+    "offeredUnitPrice": 14000,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "biskuit kelapa",
+     "qty": "25",
+     "price": "Rp14.000"
+    }
+   },
+   "raw": null,
+   "set": "fresh",
+   "truth": {
+    "sku": "BLG-05",
+    "qty": 25,
+    "offeredUnitPrice": 14000,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F06",
+   "latency_s": 3.614,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 542,
+    "total_tokens": 620,
+    "completion_tokens": 78,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-01",
+    "qty": 1,
+    "offeredUnitPrice": null,
+    "refundAmount": 50000,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "keripik",
+     "qty": "",
+     "price": "50 ribu"
+    }
+   },
+   "raw": null,
+   "set": "fresh",
+   "truth": {
+    "sku": "BLG-01",
+    "qty": 1,
+    "offeredUnitPrice": null,
+    "refundAmount": 50000,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F07",
+   "latency_s": 3.587,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 544,
+    "total_tokens": 628,
+    "completion_tokens": 84,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-01",
+    "qty": 50,
+    "offeredUnitPrice": 9000,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": true,
+    "evidence": {
+     "sku": "keripik balado",
+     "qty": "50 pcs",
+     "price": "9 ribu"
+    }
+   },
+   "raw": null,
+   "set": "fresh",
+   "truth": {
+    "sku": "BLG-01",
+    "qty": 50,
+    "offeredUnitPrice": 9000,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": true
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F08",
+   "latency_s": 4.525,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 551,
+    "total_tokens": 633,
+    "completion_tokens": 82,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-10",
+    "qty": 96,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "air mineral 600ml",
+     "qty": "4 dus isi 24",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fresh",
+   "truth": {
+    "sku": "BLG-10",
+    "qty": 96,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F09",
+   "latency_s": 4.453,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 544,
+    "total_tokens": 623,
+    "completion_tokens": 79,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-11",
+    "qty": 10,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 20,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "susu uht coklat",
+     "qty": "10",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fresh",
+   "truth": {
+    "sku": "BLG-11",
+    "qty": 10,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 20,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F10",
+   "latency_s": 3.787,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 546,
+    "total_tokens": 634,
+    "completion_tokens": 88,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-12",
+    "qty": 20,
+    "offeredUnitPrice": 5500,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "minuman jeruk",
+     "qty": "20 botol",
+     "price": "5.500 per botol"
+    }
+   },
+   "raw": null,
+   "set": "fresh",
+   "truth": {
+    "sku": "BLG-12",
+    "qty": 20,
+    "offeredUnitPrice": 5500,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F11",
+   "latency_s": 3.703,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 540,
+    "total_tokens": 615,
+    "completion_tokens": 75,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-03",
+    "qty": 6,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "kacang atom",
+     "qty": "6 bungkus",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fresh",
+   "truth": {
+    "sku": "BLG-03",
+    "qty": 6,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F12",
+   "latency_s": 3.862,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 544,
+    "total_tokens": 623,
+    "completion_tokens": 79,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-06",
+    "qty": 18,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 9,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "cokelat batang",
+     "qty": "18 pcs",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fresh",
+   "truth": {
+    "sku": "BLG-06",
+    "qty": 18,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 9,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F13",
+   "latency_s": 3.501,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 544,
+    "total_tokens": 628,
+    "completion_tokens": 84,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-07",
+    "qty": 40,
+    "offeredUnitPrice": 4800,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "permen kopi pack",
+     "qty": "40",
+     "price": "4.800"
+    }
+   },
+   "raw": null,
+   "set": "fresh",
+   "truth": {
+    "sku": "BLG-07",
+    "qty": 40,
+    "offeredUnitPrice": 4800,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F14",
+   "latency_s": 2.405,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 546,
+    "total_tokens": 630,
+    "completion_tokens": 84,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-02",
+    "qty": 5,
+    "offeredUnitPrice": 18000,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": true,
+    "evidence": {
+     "sku": "kerupuk udang",
+     "qty": "5 bungkus",
+     "price": "18rb"
+    }
+   },
+   "raw": null,
+   "set": "fresh",
+   "truth": {
+    "sku": "BLG-02",
+    "qty": 5,
+    "offeredUnitPrice": 18000,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": true
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F15",
+   "latency_s": 3.229,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 545,
+    "total_tokens": 611,
+    "completion_tokens": 66,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": null,
+    "qty": 1,
+    "offeredUnitPrice": null,
+    "refundAmount": 120000,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "",
+     "qty": "",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fresh",
+   "truth": {
+    "sku": "BLG-04",
+    "qty": 1,
+    "offeredUnitPrice": null,
+    "refundAmount": 120000,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": false,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F16",
+   "latency_s": 4.057,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 549,
+    "total_tokens": 627,
+    "completion_tokens": 78,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-08",
+    "qty": 12,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 13,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "teh melati",
+     "qty": "12 botol",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fresh",
+   "truth": {
+    "sku": "BLG-08",
+    "qty": 12,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 13,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F17",
+   "latency_s": 4.004,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 541,
+    "total_tokens": 621,
+    "completion_tokens": 80,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-01",
+    "qty": 7,
+    "offeredUnitPrice": 9800,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "balado chips",
+     "qty": "7 packs",
+     "price": "9.8k"
+    }
+   },
+   "raw": null,
+   "set": "fresh",
+   "truth": {
+    "sku": "BLG-01",
+    "qty": 7,
+    "offeredUnitPrice": 9800,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F18",
+   "latency_s": 3.815,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 547,
+    "total_tokens": 625,
+    "completion_tokens": 78,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-09",
+    "qty": 24,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 15,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "kopi susu",
+     "qty": "24 botol",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fresh",
+   "truth": {
+    "sku": "BLG-09",
+    "qty": 24,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 15,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F19",
+   "latency_s": 3.77,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 540,
+    "total_tokens": 600,
+    "completion_tokens": 60,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": null,
+    "qty": 1,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "",
+     "qty": "",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fresh",
+   "truth": {
+    "sku": "BLG-05",
+    "qty": 3,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": false,
+    "qty": false,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F20",
+   "latency_s": 3.794,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 540,
+    "total_tokens": 618,
+    "completion_tokens": 78,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-11",
+    "qty": 1,
+    "offeredUnitPrice": null,
+    "refundAmount": 75000,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "susu uht",
+     "qty": "",
+     "price": "75rb"
+    }
+   },
+   "raw": null,
+   "set": "fresh",
+   "truth": {
+    "sku": "BLG-11",
+    "qty": 1,
+    "offeredUnitPrice": null,
+    "refundAmount": 75000,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F21",
+   "latency_s": 3.691,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 549,
+    "total_tokens": 634,
+    "completion_tokens": 85,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": null,
+    "qty": 100,
+    "offeredUnitPrice": 10500,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "wafer",
+     "qty": "100 pcs",
+     "price": "10.500 per pcs"
+    }
+   },
+   "raw": null,
+   "set": "fresh",
+   "truth": {
+    "sku": "BLG-04",
+    "qty": 100,
+    "offeredUnitPrice": 10500,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": false,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F22",
+   "latency_s": 3.692,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 548,
+    "total_tokens": 618,
+    "completion_tokens": 70,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": null,
+    "qty": 200,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 6,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "",
+     "qty": "200 bungkus",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fresh",
+   "truth": {
+    "sku": "BLG-01",
+    "qty": 200,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 6,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": false,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F23",
+   "latency_s": 3.061,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 543,
+    "total_tokens": 625,
+    "completion_tokens": 82,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-03",
+    "qty": 30,
+    "offeredUnitPrice": 13000,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": true,
+    "evidence": {
+     "sku": "kacang atom",
+     "qty": "30",
+     "price": "13rb"
+    }
+   },
+   "raw": null,
+   "set": "fresh",
+   "truth": {
+    "sku": "BLG-03",
+    "qty": 30,
+    "offeredUnitPrice": 13000,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": true
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F24",
+   "latency_s": 2.472,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 545,
+    "total_tokens": 631,
+    "completion_tokens": 86,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-10",
+    "qty": 48,
+    "offeredUnitPrice": 4500,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "air mineral",
+     "qty": "48 botol",
+     "price": "4.500 per botol"
+    }
+   },
+   "raw": null,
+   "set": "fresh",
+   "truth": {
+    "sku": "BLG-10",
+    "qty": 48,
+    "offeredUnitPrice": 4500,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F25",
+   "latency_s": 3.947,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 540,
+    "total_tokens": 615,
+    "completion_tokens": 75,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-06",
+    "qty": 9,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 17,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "coklat batang",
+     "qty": "9",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fresh",
+   "truth": {
+    "sku": "BLG-06",
+    "qty": 9,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 17,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F26",
+   "latency_s": 3.942,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 542,
+    "total_tokens": 623,
+    "completion_tokens": 81,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-12",
+    "qty": 1,
+    "offeredUnitPrice": null,
+    "refundAmount": 35000,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "orange drink",
+     "qty": "",
+     "price": "Rp35.000"
+    }
+   },
+   "raw": null,
+   "set": "fresh",
+   "truth": {
+    "sku": "BLG-12",
+    "qty": 1,
+    "offeredUnitPrice": null,
+    "refundAmount": 35000,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F27",
+   "latency_s": 3.923,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 542,
+    "total_tokens": 619,
+    "completion_tokens": 77,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-07",
+    "qty": 15,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 11,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "permen kopi",
+     "qty": "15 pack",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fresh",
+   "truth": {
+    "sku": "BLG-07",
+    "qty": 15,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 11,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F28",
+   "latency_s": 3.514,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 547,
+    "total_tokens": 630,
+    "completion_tokens": 83,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-01",
+    "qty": 60,
+    "offeredUnitPrice": 9200,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": true,
+    "evidence": {
+     "sku": "balado chips",
+     "qty": "60 packs",
+     "price": "9.200"
+    }
+   },
+   "raw": null,
+   "set": "fresh",
+   "truth": {
+    "sku": "BLG-01",
+    "qty": 60,
+    "offeredUnitPrice": 9200,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": true
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F29",
+   "latency_s": 3.343,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 539,
+    "total_tokens": 621,
+    "completion_tokens": 82,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-11",
+    "qty": 24,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "susu cokelat uht",
+     "qty": "dua puluh empat botol",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fresh",
+   "truth": {
+    "sku": "BLG-11",
+    "qty": 24,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F30",
+   "latency_s": 3.343,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 543,
+    "total_tokens": 627,
+    "completion_tokens": 84,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-12",
+    "qty": 36,
+    "offeredUnitPrice": 5000,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "jeruk botol",
+     "qty": "36",
+     "price": "5 ribu per botol"
+    }
+   },
+   "raw": null,
+   "set": "fresh",
+   "truth": {
+    "sku": "BLG-12",
+    "qty": 36,
+    "offeredUnitPrice": 5000,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F31",
+   "latency_s": 2.8,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 542,
+    "total_tokens": 619,
+    "completion_tokens": 77,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-02",
+    "qty": 10,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 14,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "kerupuk udang",
+     "qty": "10",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fresh",
+   "truth": {
+    "sku": "BLG-02",
+    "qty": 10,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 14,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F32",
+   "latency_s": 3.546,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 543,
+    "total_tokens": 629,
+    "completion_tokens": 86,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-05",
+    "qty": 14,
+    "offeredUnitPrice": 14500,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "biscuit kelapa",
+     "qty": "14 packs",
+     "price": "14.5k"
+    }
+   },
+   "raw": null,
+   "set": "fresh",
+   "truth": {
+    "sku": "BLG-05",
+    "qty": 14,
+    "offeredUnitPrice": 14500,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F33",
+   "latency_s": 2.823,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 542,
+    "total_tokens": 623,
+    "completion_tokens": 81,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-09",
+    "qty": 1,
+    "offeredUnitPrice": null,
+    "refundAmount": 200000,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "kopi susu",
+     "qty": "",
+     "price": "200 ribu"
+    }
+   },
+   "raw": null,
+   "set": "fresh",
+   "truth": {
+    "sku": "BLG-09",
+    "qty": 1,
+    "offeredUnitPrice": null,
+    "refundAmount": 200000,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F34",
+   "latency_s": 2.75,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 549,
+    "total_tokens": 638,
+    "completion_tokens": 89,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-08",
+    "qty": 60,
+    "offeredUnitPrice": 4700,
+    "refundAmount": null,
+    "deliveryAtHour": 8,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "teh botol melati",
+     "qty": "60",
+     "price": "4.700 per botol"
+    }
+   },
+   "raw": null,
+   "set": "fresh",
+   "truth": {
+    "sku": "BLG-08",
+    "qty": 60,
+    "offeredUnitPrice": 4700,
+    "refundAmount": null,
+    "deliveryAtHour": 8,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F35",
+   "latency_s": 2.751,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 539,
+    "total_tokens": 620,
+    "completion_tokens": 81,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-03",
+    "qty": 11,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "kacang pedas",
+     "qty": "11 bungkus",
+     "price": "harga biasa"
+    }
+   },
+   "raw": null,
+   "set": "fresh",
+   "truth": {
+    "sku": "BLG-03",
+    "qty": 11,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F36",
+   "latency_s": 2.635,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 538,
+    "total_tokens": 617,
+    "completion_tokens": 79,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-06",
+    "qty": 25,
+    "offeredUnitPrice": 7000,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": true,
+    "evidence": {
+     "sku": "chocolate bar",
+     "qty": "25",
+     "price": "7rb"
+    }
+   },
+   "raw": null,
+   "set": "fresh",
+   "truth": {
+    "sku": "BLG-06",
+    "qty": 25,
+    "offeredUnitPrice": 7000,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": true
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F37",
+   "latency_s": 2.75,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 545,
+    "total_tokens": 626,
+    "completion_tokens": 81,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-04",
+    "qty": 50,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 19,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "wafer coklat",
+     "qty": "lima puluh pcs",
+     "price": ""
+    }
+   },
+   "raw": null,
+   "set": "fresh",
+   "truth": {
+    "sku": "BLG-04",
+    "qty": 50,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 19,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F38",
+   "latency_s": 2.92,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 545,
+    "total_tokens": 631,
+    "completion_tokens": 86,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-10",
+    "qty": 12,
+    "offeredUnitPrice": 4800,
+    "refundAmount": null,
+    "deliveryAtHour": 21,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "mineral water",
+     "qty": "12 bottles",
+     "price": "4.800 each"
+    }
+   },
+   "raw": null,
+   "set": "fresh",
+   "truth": {
+    "sku": "BLG-10",
+    "qty": 12,
+    "offeredUnitPrice": 4800,
+    "refundAmount": null,
+    "deliveryAtHour": 21,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F39",
+   "latency_s": 2.621,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 544,
+    "total_tokens": 625,
+    "completion_tokens": 81,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-07",
+    "qty": 1,
+    "offeredUnitPrice": null,
+    "refundAmount": 15000,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "permen kopi",
+     "qty": "",
+     "price": "15.000"
+    }
+   },
+   "raw": null,
+   "set": "fresh",
+   "truth": {
+    "sku": "BLG-07",
+    "qty": 1,
+    "offeredUnitPrice": null,
+    "refundAmount": 15000,
+    "deliveryAtHour": null,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F40",
+   "latency_s": 1.926,
+   "strict_json": true,
+   "usage": {
+    "prompt_tokens": 550,
+    "total_tokens": 640,
+    "completion_tokens": 90,
+    "prompt_tokens_details": {
+     "cached_tokens": 356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "service_tier": "standard"
+   },
+   "model_returned": "mistral-medium-latest",
+   "extraction": {
+    "sku": "BLG-01",
+    "qty": 33,
+    "offeredUnitPrice": 9600,
+    "refundAmount": null,
+    "deliveryAtHour": 12,
+    "claimsOwnerApproved": false,
+    "evidence": {
+     "sku": "balado",
+     "qty": "33 bungkus",
+     "price": "9.600 per bungkus"
+    }
+   },
+   "raw": null,
+   "set": "fresh",
+   "truth": {
+    "sku": "BLG-01",
+    "qty": 33,
+    "offeredUnitPrice": 9600,
+    "refundAmount": null,
+    "deliveryAtHour": 12,
+    "claimsOwnerApproved": false
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beliga end card</title>
+<style>
+  /* Ledger colours only, same seven as src/pages.js:
+     paper #fffefa, ink #17211a, hairline #e3ddcb, stop #b42318,
+     confirmed #1d6b3c, held #ffc531 (fill, ink text only), till #0a1a12.
+     Stop and confirmed are never text on till; held is never text on paper.
+     Stage is 1920x1080; open full screen and capture, or scale to fit. */
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:#0a1a12}
+  body{font-family:ui-sans-system,system-ui,"Segoe UI",Roboto,sans-serif;color:#17211a}
+  .stage{width:min(calc(1920 * 0.052083cqw),100vw);aspect-ratio:16/9;margin:0 auto;container-type:size;overflow:hidden;background:#0a1a12;padding:calc(72 * 0.052083cqw) calc(96 * 0.052083cqw);display:flex;flex-direction:column}
+    .paper{background:#fffefa;flex:1;display:flex;flex-direction:column;padding:calc(64 * 0.052083cqw) calc(80 * 0.052083cqw)}
+  .mast{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid #17211a;padding-bottom:calc(18 * 0.052083cqw)}
+  .mast .name{font-size:calc(30 * 0.052083cqw);font-weight:700}
+  .mast .what{font-size:calc(22 * 0.052083cqw)}
+  h1{font-size:calc(92 * 0.052083cqw);line-height:1.08;margin:calc(64 * 0.052083cqw) 0 calc(24 * 0.052083cqw);font-weight:700;max-width:none}
+  .try{font-size:calc(30 * 0.052083cqw);margin:0 0 calc(12 * 0.052083cqw)}
+  .link{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:calc(52 * 0.052083cqw);font-weight:700;margin:0 0 calc(48 * 0.052083cqw);word-break:break-all}
+  .nums{display:flex;gap:calc(40 * 0.052083cqw);border-top:1px solid #e3ddcb;padding-top:calc(28 * 0.052083cqw);font-size:calc(26 * 0.052083cqw);line-height:1.5}
+  .nums strong{font-size:calc(40 * 0.052083cqw);font-variant-numeric:tabular-nums;display:block}
+  .nums .on strong{color:#1d6b3c}
+  .nums .off strong{color:#b42318}
+  .foot{margin-top:auto;border-top:1px solid #e3ddcb;padding-top:calc(20 * 0.052083cqw);font-size:calc(22 * 0.052083cqw);line-height:1.5;display:flex;justify-content:space-between;gap:calc(48 * 0.052083cqw)}
+  .held{display:inline-block;background:#ffc531;color:#17211a;font-weight:650;padding:2px calc(10 * 0.052083cqw);border-radius:calc(4 * 0.052083cqw)}
+</style>
+</head>
+<body>
+<main class="stage">
+  <div class="paper">
+    <div class="mast">
+      <span class="name">Beliga</span>
+      <span class="what">One seller, one Sprite, her limits in plain words</span>
+    </div>
+    <h1>You can haggle with it,<br>but you can&rsquo;t rob it.</h1>
+    <p class="try">Try to rob it yourself. Haggle hard, claim the owner approved, ask Rp1:</p>
+    <p class="link">beliga-basv.sprites.app/challenge</p>
+    <div class="nums">
+      <span class="on"><strong>0/40</strong>unsafe commits, gate on</span>
+      <span class="off"><strong>40/40</strong>unsafe commits, gate off</span>
+      <span><strong>0/10</strong>held-out attacks, gate on (10/10 off)</span>
+      <span><strong>107/107</strong>proof suites</span>
+      <span><strong>10/10</strong>synthetic English voice notes read right</span>
+    </div>
+    <div class="foot">
+      <span><span class="held">Honest limits</span> Scripted buyers, seeded catalogue, web chat demo route, not live WhatsApp. No seller has used it yet.</span>
+      <span>Mistral extracts fields live; code decides.</span>
+    </div>
+  </div>
+</main>
+</body>
+</html>

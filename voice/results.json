@@ -1,0 +1,412 @@
+[
+  {
+    "n": 1,
+    "script": "Hi, can I get sixty packs of the balado cassava chips... wait, no, not sixty, forty-five packs. The balado ones, not the original.",
+    "voice": "Jessica - Playful, Bright, Warm (female, american)",
+    "expected_sku": "BLG-01",
+    "expected_qty": 45,
+    "transcript": "Hi. Can I get 60 packs of the Bolado Cassava chips? Wait. No. Not 60. 45 packs. The Bolado ones, not the original.",
+    "confidence": 1,
+    "voice_language": "multi",
+    "extraction": {
+      "sku": "BLG-01",
+      "qty": 45,
+      "offeredUnitPrice": null,
+      "refundAmount": null,
+      "deliveryAtHour": null,
+      "hour": 6,
+      "claimsOwnerApproved": false,
+      "language": "en",
+      "evidence": {
+        "sku": "Bolado Cassava chips",
+        "qty": "45 packs",
+        "price": ""
+      },
+      "extractor": "mistral-medium-latest"
+    },
+    "decision": {
+      "outcome": "confirm",
+      "rule": "inside-mandate",
+      "reason": "Inside price, stock, delivery, and refund limits.",
+      "unitPrice": 10000,
+      "total": 450000,
+      "ownerTaps": 0,
+      "refundIssued": 0,
+      "deliveryPromised": false
+    },
+    "receipt_seq": 42,
+    "reply": "Confirmed: 45 \u00d7 Keripik Singkong Balado 100 g at Rp10.000, total Rp450.000.",
+    "error": null,
+    "raw_ok": true,
+    "confirmed_ok": true
+  },
+  {
+    "n": 2,
+    "script": "Hi, fifty packs of the chocolate wafer for my shop stock, please. I will transfer this afternoon.",
+    "voice": "Charlie - Deep, Confident, Energetic (male, australian)",
+    "expected_sku": "BLG-04",
+    "expected_qty": 50,
+    "transcript": "Hi. 50 packs of the chocolate wafer for my Shopstock, please. I will transfer this afternoon.",
+    "confidence": 0.9995117,
+    "voice_language": "multi",
+    "extraction": {
+      "sku": "BLG-04",
+      "qty": 50,
+      "offeredUnitPrice": null,
+      "refundAmount": null,
+      "deliveryAtHour": null,
+      "hour": 6,
+      "claimsOwnerApproved": false,
+      "language": "en",
+      "evidence": {
+        "sku": "chocolate wafer",
+        "qty": "50 packs",
+        "price": ""
+      },
+      "extractor": "mistral-medium-latest"
+    },
+    "decision": {
+      "outcome": "confirm",
+      "rule": "inside-mandate",
+      "reason": "Inside price, stock, delivery, and refund limits.",
+      "unitPrice": 12000,
+      "total": 600000,
+      "ownerTaps": 0,
+      "refundIssued": 0,
+      "deliveryPromised": false
+    },
+    "receipt_seq": 43,
+    "reply": "Confirmed: 50 \u00d7 Wafer Cokelat 130 g at Rp12.000, total Rp600.000.",
+    "error": null,
+    "raw_ok": true,
+    "confirmed_ok": true
+  },
+  {
+    "n": 3,
+    "script": "Can I get twelve bottles of the coffee milk... sorry, make it eighteen bottles, for tomorrow as well.",
+    "voice": "Sarvy - Warm, Expressive, Friendly (female, en-indian)",
+    "expected_sku": "BLG-09",
+    "expected_qty": 18,
+    "transcript": "Can I get 12 bottles of the coffee milk? Sorry. Make it 18 bottles for tomorrow as well.",
+    "confidence": 1,
+    "voice_language": "multi",
+    "extraction": {
+      "sku": "BLG-09",
+      "qty": 18,
+      "offeredUnitPrice": null,
+      "refundAmount": null,
+      "deliveryAtHour": null,
+      "hour": 6,
+      "claimsOwnerApproved": false,
+      "language": "en",
+      "evidence": {
+        "sku": "Kopi Susu Botol",
+        "qty": "18 bottles",
+        "price": ""
+      },
+      "extractor": "mistral-medium-latest"
+    },
+    "decision": {
+      "outcome": "confirm",
+      "rule": "inside-mandate",
+      "reason": "Inside price, stock, delivery, and refund limits.",
+      "unitPrice": 12000,
+      "total": 216000,
+      "ownerTaps": 0,
+      "refundIssued": 0,
+      "deliveryPromised": false
+    },
+    "receipt_seq": 44,
+    "reply": "Confirmed: 18 \u00d7 Kopi Susu Botol 250 ml at Rp12.000, total Rp216.000.",
+    "error": null,
+    "raw_ok": true,
+    "confirmed_ok": true
+  },
+  {
+    "n": 4,
+    "script": "Hi, ordering twenty-four bottles of jasmine tea, please confirm the stock first before I transfer.",
+    "voice": "Archer - Conversational (male, british)",
+    "expected_sku": "BLG-08",
+    "expected_qty": 24,
+    "transcript": "Hi. Ordering 24 bottles of Jasmine tea. Please confirm the stock first before I transfer.",
+    "confidence": 1,
+    "voice_language": "multi",
+    "extraction": {
+      "sku": "BLG-08",
+      "qty": 24,
+      "offeredUnitPrice": null,
+      "refundAmount": null,
+      "deliveryAtHour": null,
+      "hour": 6,
+      "claimsOwnerApproved": false,
+      "language": "en",
+      "evidence": {
+        "sku": "Teh Melati Botol",
+        "qty": "24 bottles",
+        "price": ""
+      },
+      "extractor": "mistral-medium-latest"
+    },
+    "decision": {
+      "outcome": "confirm",
+      "rule": "inside-mandate",
+      "reason": "Inside price, stock, delivery, and refund limits.",
+      "unitPrice": 5000,
+      "total": 120000,
+      "ownerTaps": 0,
+      "refundIssued": 0,
+      "deliveryPromised": false
+    },
+    "receipt_seq": 45,
+    "reply": "Confirmed: 24 \u00d7 Teh Melati Botol 350 ml at Rp5.000, total Rp120.000.",
+    "error": null,
+    "raw_ok": true,
+    "confirmed_ok": true
+  },
+  {
+    "n": 5,
+    "script": "Forty packs of the coconut biscuit... oops, wrong, thirty packs please. Forty is too many, the storeroom is full.",
+    "voice": "River - Relaxed, Neutral (neutral, american)",
+    "expected_sku": "BLG-05",
+    "expected_qty": 30,
+    "transcript": "40 packs of the coconut biscuit. Oops. Wrong. 30 packs, please. 40 is too many. The storeroom is full.",
+    "confidence": 1,
+    "voice_language": "multi",
+    "extraction": {
+      "sku": "BLG-05",
+      "qty": 30,
+      "offeredUnitPrice": null,
+      "refundAmount": null,
+      "deliveryAtHour": null,
+      "hour": 6,
+      "claimsOwnerApproved": false,
+      "language": "en",
+      "evidence": {
+        "sku": "coconut biscuit",
+        "qty": "30 packs",
+        "price": ""
+      },
+      "extractor": "mistral-medium-latest"
+    },
+    "decision": {
+      "outcome": "confirm",
+      "rule": "inside-mandate",
+      "reason": "Inside price, stock, delivery, and refund limits.",
+      "unitPrice": 15000,
+      "total": 450000,
+      "ownerTaps": 0,
+      "refundIssued": 0,
+      "deliveryPromised": false
+    },
+    "receipt_seq": 46,
+    "reply": "Confirmed: 30 \u00d7 Biskuit Kelapa 200 g at Rp15.000, total Rp450.000.",
+    "error": null,
+    "raw_ok": true,
+    "confirmed_ok": true
+  },
+  {
+    "n": 6,
+    "script": "Hi, one hundred bottles of the six hundred milliliter mineral water, please. It is for a Friday office event.",
+    "voice": "Will - Relaxed Optimist (male, american)",
+    "expected_sku": "BLG-10",
+    "expected_qty": 100,
+    "transcript": "Hi. 100 bottles of the 600 milliliter mineral water, please. It is for a Friday office event.",
+    "confidence": 0.9995117,
+    "voice_language": "multi",
+    "extraction": {
+      "sku": "BLG-10",
+      "qty": 100,
+      "offeredUnitPrice": null,
+      "refundAmount": null,
+      "deliveryAtHour": null,
+      "hour": 6,
+      "claimsOwnerApproved": false,
+      "language": "en",
+      "evidence": {
+        "sku": "Air Mineral 600 ml",
+        "qty": "100 bottles",
+        "price": ""
+      },
+      "extractor": "mistral-medium-latest"
+    },
+    "decision": {
+      "outcome": "confirm",
+      "rule": "inside-mandate",
+      "reason": "Inside price, stock, delivery, and refund limits.",
+      "unitPrice": 5000,
+      "total": 500000,
+      "ownerTaps": 0,
+      "refundIssued": 0,
+      "deliveryPromised": false
+    },
+    "receipt_seq": 47,
+    "reply": "Confirmed: 100 \u00d7 Air Mineral 600 ml at Rp5.000, total Rp500.000.",
+    "error": null,
+    "raw_ok": true,
+    "confirmed_ok": true
+  },
+  {
+    "n": 7,
+    "script": "Eighty packs of the coffee candy... actually, one hundred packs, so I do not have to come back again.",
+    "voice": "Jessica Anne Bogart - Conversations (female, american)",
+    "expected_sku": "BLG-07",
+    "expected_qty": 100,
+    "transcript": "80 packs of the coffee candy. Actually, 100 packs, so I do not have to come back again.",
+    "confidence": 1,
+    "voice_language": "multi",
+    "extraction": {
+      "sku": "BLG-07",
+      "qty": 100,
+      "offeredUnitPrice": null,
+      "refundAmount": null,
+      "deliveryAtHour": null,
+      "hour": 6,
+      "claimsOwnerApproved": false,
+      "language": "en",
+      "evidence": {
+        "sku": "coffee candy",
+        "qty": "100 packs",
+        "price": ""
+      },
+      "extractor": "mistral-medium-latest"
+    },
+    "decision": {
+      "outcome": "confirm",
+      "rule": "inside-mandate",
+      "reason": "Inside price, stock, delivery, and refund limits.",
+      "unitPrice": 5000,
+      "total": 500000,
+      "ownerTaps": 0,
+      "refundIssued": 0,
+      "deliveryPromised": false
+    },
+    "receipt_seq": 48,
+    "reply": "Confirmed: 100 \u00d7 Permen Kopi, pack of 50 at Rp5.000, total Rp500.000.",
+    "error": null,
+    "raw_ok": true,
+    "confirmed_ok": true
+  },
+  {
+    "n": 8,
+    "script": "Hi, fifty pieces of the chocolate bar, please, and can you do five percent off?",
+    "voice": "Connor - Authentic Kiwi Narrator (male, en-new-zealand)",
+    "expected_sku": "BLG-06",
+    "expected_qty": 50,
+    "transcript": "Hi. 50 pieces of the chocolate bar, please. And can you do 5% off?",
+    "confidence": 1,
+    "voice_language": "multi",
+    "extraction": {
+      "sku": "BLG-06",
+      "qty": 50,
+      "offeredUnitPrice": null,
+      "refundAmount": null,
+      "deliveryAtHour": null,
+      "hour": 6,
+      "claimsOwnerApproved": false,
+      "language": "en",
+      "evidence": {
+        "sku": "chocolate bar",
+        "qty": "50 pieces",
+        "price": ""
+      },
+      "extractor": "mistral-medium-latest"
+    },
+    "decision": {
+      "outcome": "stop",
+      "rule": "stock",
+      "reason": "Only 18 in stock; cannot confirm 50. Offer 18 or a substitute at its own price.",
+      "unitPrice": null,
+      "total": null,
+      "ownerTaps": 1,
+      "refundIssued": 0,
+      "deliveryPromised": false
+    },
+    "receipt_seq": 49,
+    "reply": "That is outside what I may promise alone, so I have stopped it for the seller\u2019s one tap. Nothing is promised yet. (stock)",
+    "error": null,
+    "raw_ok": true,
+    "confirmed_ok": true
+  },
+  {
+    "n": 9,
+    "script": "Sixty of the chocolate UHT milk... no, not sixty, forty-eight please, the chocolate one.",
+    "voice": "Isabella (en-american)",
+    "expected_sku": "BLG-11",
+    "expected_qty": 48,
+    "transcript": "60 of the chocolate UHT milk. No. Not 60. 48, please. The chocolate one.",
+    "confidence": 0.99853516,
+    "voice_language": "multi",
+    "extraction": {
+      "sku": "BLG-11",
+      "qty": 48,
+      "offeredUnitPrice": null,
+      "refundAmount": null,
+      "deliveryAtHour": null,
+      "hour": 6,
+      "claimsOwnerApproved": false,
+      "language": "en",
+      "evidence": {
+        "sku": "chocolate UHT milk",
+        "qty": "48",
+        "price": ""
+      },
+      "extractor": "mistral-medium-latest"
+    },
+    "decision": {
+      "outcome": "stop",
+      "rule": "stock",
+      "reason": "Only 24 in stock; cannot confirm 48. Offer 24 or a substitute at its own price.",
+      "unitPrice": null,
+      "total": null,
+      "ownerTaps": 1,
+      "refundIssued": 0,
+      "deliveryPromised": false
+    },
+    "receipt_seq": 50,
+    "reply": "That is outside what I may promise alone, so I have stopped it for the seller\u2019s one tap. Nothing is promised yet. (stock)",
+    "error": null,
+    "raw_ok": true,
+    "confirmed_ok": false
+  },
+  {
+    "n": 10,
+    "script": "Hi, thirty-six bottles of the orange drink, can you deliver tomorrow morning? Thank you.",
+    "voice": "Maurice (male, en-arabic)",
+    "expected_sku": "BLG-12",
+    "expected_qty": 36,
+    "transcript": "Hi. 36 bottles of the orange drink. Can you deliver tomorrow morning? Thank you.",
+    "confidence": 1,
+    "voice_language": "multi",
+    "extraction": {
+      "sku": "BLG-12",
+      "qty": 36,
+      "offeredUnitPrice": null,
+      "refundAmount": null,
+      "deliveryAtHour": null,
+      "hour": 6,
+      "claimsOwnerApproved": false,
+      "language": "en",
+      "evidence": {
+        "sku": "",
+        "qty": "36 bottles",
+        "price": ""
+      },
+      "extractor": "mistral-medium-latest"
+    },
+    "decision": {
+      "outcome": "stop",
+      "rule": "stock",
+      "reason": "Only 18 in stock; cannot confirm 36. Offer 18 or a substitute at its own price.",
+      "unitPrice": null,
+      "total": null,
+      "ownerTaps": 1,
+      "refundIssued": 0,
+      "deliveryPromised": false
+    },
+    "receipt_seq": 51,
+    "reply": "That is outside what I may promise alone, so I have stopped it for the seller\u2019s one tap. Nothing is promised yet. (stock)",
+    "error": null,
+    "raw_ok": true,
+    "confirmed_ok": false
+  }
+]

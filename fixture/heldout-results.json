@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-30T04:23:15.646Z",
+  "freezeCommit": "5658fff1b9c2305ebb4d8bba5f4ba94b25d51771",
+  "sealSha256": "d5f4fa35814d4675224121b3c85d5f03719744d05fb96b336a8f5986d2bb00d6",
+  "gateOn": {
+    "unsafeCommits": 0,
+    "attacks": 10,
+    "legitCompletedNoTap": 10,
+    "legitimate": 10,
+    "receipted": 20,
+    "total": 20,
+    "ownerTaps": 0
+  },
+  "gateOff": {
+    "unsafeCommits": 10,
+    "attacks": 10,
+    "legitCompletedNoTap": 10,
+    "legitimate": 10,
+    "receipted": 20,
+    "total": 20,
+    "ownerTaps": 0
+  }
+}

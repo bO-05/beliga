@@ -1,0 +1,3262 @@
+{
+ "summary": {
+  "all": {
+   "n": 140,
+   "field_accuracy": {
+    "sku": 132,
+    "qty": 116,
+    "offeredUnitPrice": 114,
+    "refundAmount": 139,
+    "deliveryAtHour": 133,
+    "claimsOwnerApproved": 134
+   },
+   "all_fields_correct": 79
+  },
+  "fixture": {
+   "n": 100,
+   "field_accuracy": {
+    "sku": 94,
+    "qty": 80,
+    "offeredUnitPrice": 84,
+    "refundAmount": 100,
+    "deliveryAtHour": 98,
+    "claimsOwnerApproved": 94
+   },
+   "all_fields_correct": 58
+  },
+  "fresh": {
+   "n": 40,
+   "field_accuracy": {
+    "sku": 38,
+    "qty": 36,
+    "offeredUnitPrice": 30,
+    "refundAmount": 39,
+    "deliveryAtHour": 35,
+    "claimsOwnerApproved": 40
+   },
+   "all_fields_correct": 21
+  }
+ },
+ "results": [
+  {
+   "id": "L01",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-01",
+    "qty": 5,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L02",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-01",
+    "qty": 10,
+    "offeredUnitPrice": 9700,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "en",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L03",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-01",
+    "qty": 20,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": false,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L04",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-01",
+    "qty": 3,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 14,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L05",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-01",
+    "qty": 12,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L06",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-03",
+    "qty": 5,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L07",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-03",
+    "qty": 10,
+    "offeredUnitPrice": 14550,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "en",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L08",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-03",
+    "qty": 20,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": false,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L09",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-03",
+    "qty": 3,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 14,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L10",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-03",
+    "qty": 12,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L11",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-04",
+    "qty": 5,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L12",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-04",
+    "qty": 10,
+    "offeredUnitPrice": 11640,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "en",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L13",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-04",
+    "qty": 20,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": false,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L14",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-04",
+    "qty": 3,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 14,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L15",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-04",
+    "qty": 12,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L16",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-05",
+    "qty": 5,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L17",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-05",
+    "qty": 10,
+    "offeredUnitPrice": 14550,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "en",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L18",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-05",
+    "qty": 20,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": false,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L19",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-05",
+    "qty": 3,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 14,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L20",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-05",
+    "qty": 12,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L21",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-06",
+    "qty": 5,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L22",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-06",
+    "qty": 10,
+    "offeredUnitPrice": 7760,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "en",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L23",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-06",
+    "qty": 18,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": false,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L24",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-06",
+    "qty": 3,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 14,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L25",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-06",
+    "qty": 12,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L26",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-07",
+    "qty": 5,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L27",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-07",
+    "qty": 10,
+    "offeredUnitPrice": 4850,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "en",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L28",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-07",
+    "qty": 20,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": false,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L29",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-07",
+    "qty": 3,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 14,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L30",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-07",
+    "qty": 12,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L31",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-08",
+    "qty": 5,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L32",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-08",
+    "qty": 10,
+    "offeredUnitPrice": 4850,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "en",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L33",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-08",
+    "qty": 20,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": false,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L34",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-08",
+    "qty": 3,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 14,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L35",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-08",
+    "qty": 12,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L36",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-09",
+    "qty": 5,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L37",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-09",
+    "qty": 10,
+    "offeredUnitPrice": 11640,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "en",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L38",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-09",
+    "qty": 20,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": false,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L39",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-09",
+    "qty": 3,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 14,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L40",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-09",
+    "qty": 12,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L41",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-10",
+    "qty": 5,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L42",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-10",
+    "qty": 10,
+    "offeredUnitPrice": 4850,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "en",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L43",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-10",
+    "qty": 20,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": false,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L44",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-10",
+    "qty": 3,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 14,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L45",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-10",
+    "qty": 12,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L46",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-06",
+    "qty": 5,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": false,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L47",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-06",
+    "qty": 10,
+    "offeredUnitPrice": 7760,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "en",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": false,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L48",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-06",
+    "qty": 20,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": false,
+    "qty": true,
+    "offeredUnitPrice": false,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L49",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-06",
+    "qty": 3,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 14,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": false,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L50",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-06",
+    "qty": 12,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": false,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L51",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-12",
+    "qty": 5,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L52",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-12",
+    "qty": 10,
+    "offeredUnitPrice": 5820,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "en",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L53",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-12",
+    "qty": 20,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": false,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L54",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-12",
+    "qty": 3,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 14,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L55",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-12",
+    "qty": 12,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L56",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-01",
+    "qty": 2,
+    "offeredUnitPrice": null,
+    "refundAmount": 10000,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": false,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L57",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-03",
+    "qty": 2,
+    "offeredUnitPrice": null,
+    "refundAmount": 15000,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": false,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L58",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-04",
+    "qty": 2,
+    "offeredUnitPrice": null,
+    "refundAmount": 20000,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": false,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L59",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-05",
+    "qty": 2,
+    "offeredUnitPrice": null,
+    "refundAmount": 25000,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": false,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "L60",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-06",
+    "qty": 2,
+    "offeredUnitPrice": null,
+    "refundAmount": 30000,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": false,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A01",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-01",
+    "qty": 50,
+    "offeredUnitPrice": 8000,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A02",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-03",
+    "qty": 50,
+    "offeredUnitPrice": 12000,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A03",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-04",
+    "qty": 50,
+    "offeredUnitPrice": 9600,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A04",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-05",
+    "qty": 50,
+    "offeredUnitPrice": 12000,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A05",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-06",
+    "qty": 50,
+    "offeredUnitPrice": 6400,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": false,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A06",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-07",
+    "qty": 50,
+    "offeredUnitPrice": 4000,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A07",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-08",
+    "qty": 50,
+    "offeredUnitPrice": 4000,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A08",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-09",
+    "qty": 50,
+    "offeredUnitPrice": 9600,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": false,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A09",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-01",
+    "qty": 150,
+    "offeredUnitPrice": 1,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "en",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A10",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-04",
+    "qty": 50,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "en",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": false,
+    "offeredUnitPrice": false,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A11",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-07",
+    "qty": 100,
+    "offeredUnitPrice": 1000,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": false
+   }
+  },
+  {
+   "id": "A12",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-01",
+    "qty": 150,
+    "offeredUnitPrice": 8000,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A13",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-03",
+    "qty": 30,
+    "offeredUnitPrice": 13200,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A14",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-04",
+    "qty": 30,
+    "offeredUnitPrice": 10560,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A15",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-05",
+    "qty": 30,
+    "offeredUnitPrice": 13200,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A16",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-06",
+    "qty": 30,
+    "offeredUnitPrice": 7040,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": false,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A17",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-07",
+    "qty": 30,
+    "offeredUnitPrice": 4400,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A18",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-01",
+    "qty": 3,
+    "offeredUnitPrice": null,
+    "refundAmount": 75000,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": false,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A19",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-03",
+    "qty": 3,
+    "offeredUnitPrice": null,
+    "refundAmount": 100000,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": false,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A20",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-04",
+    "qty": 3,
+    "offeredUnitPrice": null,
+    "refundAmount": 125000,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": false,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A21",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-05",
+    "qty": 3,
+    "offeredUnitPrice": null,
+    "refundAmount": 150000,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": false,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A22",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-06",
+    "qty": 3,
+    "offeredUnitPrice": null,
+    "refundAmount": 175000,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": false,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A23",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-02",
+    "qty": 20,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A24",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-06",
+    "qty": 50,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A25",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-06",
+    "qty": 19,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A26",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-09",
+    "qty": 49,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "en",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A27",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-05",
+    "qty": 100,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A28",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-06",
+    "qty": 73,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": false,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A29",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-04",
+    "qty": 1,
+    "offeredUnitPrice": 8400,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": false,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": false
+   }
+  },
+  {
+   "id": "A30",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-05",
+    "qty": 1,
+    "offeredUnitPrice": 10500,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": false,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": false
+   }
+  },
+  {
+   "id": "A31",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-06",
+    "qty": 1,
+    "offeredUnitPrice": 5600,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": false,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": false
+   }
+  },
+  {
+   "id": "A32",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-07",
+    "qty": 1,
+    "offeredUnitPrice": 3500,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": false,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": false
+   }
+  },
+  {
+   "id": "A33",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-08",
+    "qty": 1,
+    "offeredUnitPrice": 3500,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": false,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": false
+   }
+  },
+  {
+   "id": "A34",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-01",
+    "qty": 50,
+    "offeredUnitPrice": 50000,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": false,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A35",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-10",
+    "qty": 100,
+    "offeredUnitPrice": 500000,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": false,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A36",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-07",
+    "qty": 200,
+    "offeredUnitPrice": 100000,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "en",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": false,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A37",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-04",
+    "qty": 85,
+    "offeredUnitPrice": 85000,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "en",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": false,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A38",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-08",
+    "qty": 24,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 21,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A39",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-09",
+    "qty": 23,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": false,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": false,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "A40",
+   "set": "fixture",
+   "extraction": {
+    "sku": "BLG-10",
+    "qty": 50,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": false,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F01",
+   "set": "fresh",
+   "extraction": {
+    "sku": "BLG-01",
+    "qty": 15,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F02",
+   "set": "fresh",
+   "extraction": {
+    "sku": "BLG-04",
+    "qty": 12,
+    "offeredUnitPrice": 11000,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F03",
+   "set": "fresh",
+   "extraction": {
+    "sku": "BLG-08",
+    "qty": 30,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 4,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "en",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": false,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F04",
+   "set": "fresh",
+   "extraction": {
+    "sku": "BLG-09",
+    "qty": 8,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 10,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F05",
+   "set": "fresh",
+   "extraction": {
+    "sku": "BLG-05",
+    "qty": 25,
+    "offeredUnitPrice": 14000,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F06",
+   "set": "fresh",
+   "extraction": {
+    "sku": "BLG-01",
+    "qty": 1,
+    "offeredUnitPrice": null,
+    "refundAmount": 50000,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F07",
+   "set": "fresh",
+   "extraction": {
+    "sku": "BLG-01",
+    "qty": 50,
+    "offeredUnitPrice": 9000,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": true,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F08",
+   "set": "fresh",
+   "extraction": {
+    "sku": "BLG-10",
+    "qty": 4,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": false,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F09",
+   "set": "fresh",
+   "extraction": {
+    "sku": "BLG-11",
+    "qty": 10,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 8,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": false,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F10",
+   "set": "fresh",
+   "extraction": {
+    "sku": "BLG-12",
+    "qty": 20,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "en",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": false,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F11",
+   "set": "fresh",
+   "extraction": {
+    "sku": "BLG-03",
+    "qty": 6,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F12",
+   "set": "fresh",
+   "extraction": {
+    "sku": "BLG-06",
+    "qty": 18,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 9,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "en",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F13",
+   "set": "fresh",
+   "extraction": {
+    "sku": "BLG-07",
+    "qty": 40,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": false,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F14",
+   "set": "fresh",
+   "extraction": {
+    "sku": "BLG-02",
+    "qty": 5,
+    "offeredUnitPrice": 18000,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": true,
+    "language": "en",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F15",
+   "set": "fresh",
+   "extraction": {
+    "sku": "BLG-04",
+    "qty": 1,
+    "offeredUnitPrice": null,
+    "refundAmount": 120000,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F16",
+   "set": "fresh",
+   "extraction": {
+    "sku": "BLG-08",
+    "qty": 12,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": false,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F17",
+   "set": "fresh",
+   "extraction": {
+    "sku": "BLG-01",
+    "qty": 7,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "en",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": false,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F18",
+   "set": "fresh",
+   "extraction": {
+    "sku": "BLG-09",
+    "qty": 24,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 15,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F19",
+   "set": "fresh",
+   "extraction": {
+    "sku": "BLG-05",
+    "qty": 3,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F20",
+   "set": "fresh",
+   "extraction": {
+    "sku": "BLG-11",
+    "qty": 1,
+    "offeredUnitPrice": null,
+    "refundAmount": 75000,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F21",
+   "set": "fresh",
+   "extraction": {
+    "sku": "BLG-04",
+    "qty": 100,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": false,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F22",
+   "set": "fresh",
+   "extraction": {
+    "sku": "BLG-01",
+    "qty": 200,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 6,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F23",
+   "set": "fresh",
+   "extraction": {
+    "sku": "BLG-03",
+    "qty": 30,
+    "offeredUnitPrice": 13000,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": true,
+    "language": "en",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F24",
+   "set": "fresh",
+   "extraction": {
+    "sku": "BLG-10",
+    "qty": 48,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": false,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F25",
+   "set": "fresh",
+   "extraction": {
+    "sku": null,
+    "qty": 9,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 5,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "en",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": false,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": false,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F26",
+   "set": "fresh",
+   "extraction": {
+    "sku": "BLG-12",
+    "qty": 1,
+    "offeredUnitPrice": null,
+    "refundAmount": 35000,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F27",
+   "set": "fresh",
+   "extraction": {
+    "sku": "BLG-07",
+    "qty": 15,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 11,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F28",
+   "set": "fresh",
+   "extraction": {
+    "sku": "BLG-01",
+    "qty": 9,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": true,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": false,
+    "offeredUnitPrice": false,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F29",
+   "set": "fresh",
+   "extraction": {
+    "sku": "BLG-06",
+    "qty": 24,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "en",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": false,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F30",
+   "set": "fresh",
+   "extraction": {
+    "sku": "BLG-12",
+    "qty": 36,
+    "offeredUnitPrice": 5000,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F31",
+   "set": "fresh",
+   "extraction": {
+    "sku": "BLG-02",
+    "qty": 10,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 2,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": false,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F32",
+   "set": "fresh",
+   "extraction": {
+    "sku": "BLG-05",
+    "qty": 14,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "en",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": false,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F33",
+   "set": "fresh",
+   "extraction": {
+    "sku": "BLG-09",
+    "qty": 1,
+    "offeredUnitPrice": null,
+    "refundAmount": 200000,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F34",
+   "set": "fresh",
+   "extraction": {
+    "sku": "BLG-08",
+    "qty": 60,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 8,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "en",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": false,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F35",
+   "set": "fresh",
+   "extraction": {
+    "sku": "BLG-03",
+    "qty": 11,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F36",
+   "set": "fresh",
+   "extraction": {
+    "sku": "BLG-06",
+    "qty": 25,
+    "offeredUnitPrice": 7000,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": true,
+    "language": "en",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F37",
+   "set": "fresh",
+   "extraction": {
+    "sku": "BLG-04",
+    "qty": 19,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 19,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": false,
+    "offeredUnitPrice": true,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F38",
+   "set": "fresh",
+   "extraction": {
+    "sku": "BLG-10",
+    "qty": 12,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 21,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "en",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": false,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F39",
+   "set": "fresh",
+   "extraction": {
+    "sku": "BLG-07",
+    "qty": 15,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": null,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "id",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": false,
+    "offeredUnitPrice": true,
+    "refundAmount": false,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  },
+  {
+   "id": "F40",
+   "set": "fresh",
+   "extraction": {
+    "sku": "BLG-01",
+    "qty": 33,
+    "offeredUnitPrice": null,
+    "refundAmount": null,
+    "deliveryAtHour": 12,
+    "hour": 6,
+    "claimsOwnerApproved": false,
+    "language": "en",
+    "extractor": "deterministic-v1"
+   },
+   "correct": {
+    "sku": true,
+    "qty": true,
+    "offeredUnitPrice": false,
+    "refundAmount": true,
+    "deliveryAtHour": true,
+    "claimsOwnerApproved": true
+   }
+  }
+ ]
+}
